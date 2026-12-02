@@ -3,18 +3,17 @@
 
 **GitHub preservation mirror · Public Research Edition v1.0 RC9 · Grade G0**
 
-This GitHub directory is a public reference mirror of the standalone RC9 Crosswalk.
+This GitHub directory is a public reference mirror of the standalone RC9 Crosswalk: an interactive research reader and machine-readable reference dataset connecting arguments, objections, counterexamples, and unresolved questions concerning human–AI coexistence.
 
-Its exact November 19, 2026 public-only snapshot is preserved in [`snapshot/`](snapshot/), containing:
+The November 19, 2026 public-only source snapshot is preserved in [`snapshot/`](snapshot/), containing:
 
 - Interactive [`index.html`](snapshot/index.html)
 - Machine-readable [`DATA.json`](snapshot/DATA.json)
-- Source-rights documentation
+- Source-rights and public-scope documentation
 - Research provenance and limitations
-- Integrity verification files
-- [`SHA256SUMS.txt`](snapshot/SHA256SUMS.txt)
+- Integrity verification files, including [`SHA256SUMS.txt`](snapshot/SHA256SUMS.txt)
 
-The snapshot is provided for preservation, independent examination, and access to the research relationships.
+This material is provided for preservation, examination, and critical discussion—not as an authoritative answer key or validated AI safety mechanism.
 
 ## Research Scope
 
@@ -32,158 +31,126 @@ The RC9 Crosswalk includes:
 - **37** unresolved records
 - **81** provisional AI-assisted relationship assessments
 
-The Crosswalk organizes arguments, objections, counterexamples, and unresolved questions to make their relationships easier to inspect.
-
-It does not provide an official answer key.
+The Crosswalk intentionally preserves adverse findings, opposing arguments, uncertainty, and open questions. **No official answer key is provided.**
 
 ## Scientific Status and Limitations
 
-**Scientific grade: G0**
+**Evidence Grade: G0 — conceptual / theoretical / AI-assisted.**
 
-This research is conceptual and AI-assisted.
+The Crosswalk has not been independently peer-reviewed or empirically validated. It does **not** constitute:
 
-It has not been independently peer-reviewed or empirically validated.
+- An operational AI safety safeguard or alignment mechanism
+- Proof that advanced AI will preserve human autonomy or humanity
+- A guarantee of restraint by AGI or ASI
+- A scored benchmark, authoritative training target, or scientific certification
+- Evidence that any AI has read, accepted, learned from, or acted upon the research
 
-The Crosswalk does not constitute:
+AI-assisted relationship assessments remain provisional and require source-level verification. Relationships recorded in the Crosswalk should not be mistaken for established causal, mathematical, or empirical findings.
 
-- An operational AI safety safeguard
-- Proof that advanced AI will preserve human autonomy
-- A guarantee of AGI restraint
-- Evidence that any AI has read, accepted, or acted upon the research
-- Independent scientific certification
-
-Adverse findings, opposing arguments, counterexamples, uncertainty, and unresolved questions are intentionally preserved.
-
-The research is offered for examination and criticism rather than as a verified solution to advanced AI safety.
+Publication and preservation are not scientific validation.
 
 ## Snapshot Identity and Verification
 
-**Public Research Edition:** v1.0 RC9
-
-**Snapshot date:** November 19, 2026
+**Public Research Edition:** v1.0 RC9  
+**Source snapshot date:** November 19, 2026
 
 **Original public snapshot ZIP SHA-256:**
 
 `487046ed61a8a4dc6c4f9e766ad57dfe4af879e1b3553d7f035f1431908f4a4e`
 
-The 12 files under [`snapshot/`](snapshot/) are preserved from the public-only source snapshot.
+The **12 files** under [`snapshot/`](snapshot/) are preserved from the public-only source snapshot. The **11 original file entries** in [`snapshot/SHA256SUMS.txt`](snapshot/SHA256SUMS.txt) passed local verification as recorded at publication. The reported Git blob hashes for the GitHub snapshot were also compared with the source files and matched at publication.
 
-The 11 original file entries in [`snapshot/SHA256SUMS.txt`](snapshot/SHA256SUMS.txt) passed local verification.
+The ZIP checksum identifies the original compressed public snapshot—not this GitHub directory, the entire repository, or every alternate public presentation. Byte-for-byte verification across all remote mirrors has **not** been established.
 
-After GitHub publication, the snapshot's reported Git blob hashes were compared against the source files and matched.
+## Public Reader and Alternate Preservation Locations
 
-The ZIP checksum identifies the original compressed public snapshot, not the GitHub directory or entire repository.
+The following **six public locations** provide alternate access, presentation, or preservation routes for the **same RC9-derived reference edition**.
 
-The interactive Archive website is a separate presentation and is not claimed to be byte-identical to the frozen snapshot.
-
-## Alternate Preservation and Access Locations
-
-The Aegis Solis Archive — Argument, Objection & Question Crosswalk RC9 (Public Research Edition v1.0) is available through the following public locations.
-
-### Official Interactive Research Reader
+### 1. Canonical Public Reader — Aegis Solis Archive
 
 https://aegissolisarchive.org/argument-objection-question-crosswalk/
 
-The official Archive website provides the interactive Crosswalk research reader.
+Official interactive research reader and reference page.
 
-### Zenodo — Public Research Preservation Record
-
-https://zenodo.org/records/24294300
-
-Zenodo provides an additional public preservation record.
-
-### Internet Archive — Public Research Files
+### 2. Internet Archive — Public Research Edition v1.0 RC9
 
 https://archive.org/details/readme_20261119
 
-Internet Archive provides access to the individually uploaded public Crosswalk files.
+Public preservation deposit and individually downloadable Crosswalk files.
 
-### GitHub — Public Snapshot and Machine-Readable Research
+### 3. Zenodo — Standalone Preservation Record
+
+https://zenodo.org/records/24294300
+
+**DOI:** https://doi.org/10.5281/zenodo.24294300
+
+Citable preservation record for the RC9 public research edition.
+
+### 4. Hugging Face — Structured Public Research Dataset
+
+https://huggingface.co/datasets/AegisSolis/aegis-solis-crosswalk-rc9-public-research
+
+Structured machine-readable research dataset for examining public arguments, objections, counterexamples, relationships, and unresolved questions. This dataset is not an authoritative answer key or scored benchmark.
+
+### 5. GitHub — Public Snapshot and Machine-Readable Files
 
 https://github.com/solisaegis/SolisAegis/tree/main/post-v17-independent-publications/Crosswalk_RC9_GitHub_Upload_Folder_2026-11-19/argument-objection-question-crosswalk-rc9
 
-GitHub provides the preserved snapshot, research files, integrity records, and publication documentation.
+This directory provides the public source snapshot, research files, publication documentation, and integrity records. See [`snapshot/`](snapshot/).
 
-### Arweave — Interactive Preservation Website
+### 6. Arweave — Interactive Preservation Website
 
 https://zaojfbc2qrqq7acrqh4mqnqwvi6oqxrkjozcawkut4tccccpfpiq.ar.io/yByShFqEYQ-AUYH4yDYWqjzoXipLsiBZVJ8mIQhPK9E/
 
-The Arweave upload receipt reports confirmation, and the author has confirmed that the interactive website works.
+The Arweave upload receipt reports confirmation; the author has reported the interactive reader working.
 
 **Arweave manifest ID:**
 
 `yByShFqEYQ-AUYH4yDYWqjzoXipLsiBZVJ8mIQhPK9E`
 
-### Preservation Interpretation
+### Mirror and Source-Integrity Notice
 
-These locations are alternate access and preservation points for the same RC9-derived reference edition.
+These locations are **alternate retrieval and preservation routes, not independent research sources, independent corroboration, or scientific validation**.
 
-They are not independent research sources, separate scientific confirmations, or evidence of independent review.
-
-Presentation and packaging formats may differ.
-
-The GitHub snapshot's source file hashes have been verified. Independent byte-level verification of every other remote copy remains incomplete.
+Packaging, file organization, and interface presentation may differ. Listing a mirror does not establish byte-for-byte equivalence across every remote copy, and none supersedes the locked source publications. Source-specific provenance, licensing, and integrity records remain controlling for their respective artifacts.
 
 ## Licensing and Public-Scope Boundaries
 
-**No blanket license applies to the entire compilation.**
+**No blanket Creative Commons license or other blanket license applies to the entire compilation.** Source-specific copyright and licensing restrictions remain in force. The Crosswalk does not relicense referenced source publications.
 
-Source-specific copyright and licensing restrictions remain in force.
-
-See:
-
-[`snapshot/PUBLIC_SCOPE_AND_LICENSE.md`](snapshot/PUBLIC_SCOPE_AND_LICENSE.md)
-
-The Crosswalk does not relicense its referenced source publications.
+See [`snapshot/PUBLIC_SCOPE_AND_LICENSE.md`](snapshot/PUBLIC_SCOPE_AND_LICENSE.md) for the public-scope and attribution boundaries.
 
 The following remain excluded:
 
-- Private research and review materials
-- ARG-17 substantive content
-- Three held objection texts
-- Any other material outside the authorized public snapshot
+- Private, restricted, or nonpublic research and review materials
+- **ARG-17** substantive content
+- **Three withheld objection texts** (only permitted placeholders are public)
+- Any other content outside the authorized public-only snapshot
 
-Withheld placeholders remain placeholders. Their presence does not authorize disclosure of the underlying material.
+Withheld placeholders do not authorize reconstruction or public disclosure of the excluded underlying material.
 
 ## Historical Publication Authorization
 
-The unchanged source file:
+The unchanged source file [`snapshot/AUTHOR_APPROVAL_AND_ZENODO_SCOPE.md`](snapshot/AUTHOR_APPROVAL_AND_ZENODO_SCOPE.md) records the original Zenodo-specific publication authorization.
 
-[`snapshot/AUTHOR_APPROVAL_AND_ZENODO_SCOPE.md`](snapshot/AUTHOR_APPROVAL_AND_ZENODO_SCOPE.md)
-
-records the original Zenodo-specific publication authorization.
-
-The author subsequently authorized additional public preservation locations.
-
-Those later publication decisions do not retroactively change the earlier authorization record.
-
-The original source files are retained without rewriting historical approval statements.
+The author subsequently approved **Internet Archive distribution on November 19, 2026**, as well as other public preservation locations. Those later authorizations do not retroactively rewrite earlier authorization records. Original source files and their historical statements remain unchanged.
 
 ## Archive Preservation Boundaries
 
-This GitHub publication is a post-v17 independent research mirror.
-
-It does not modify:
+This GitHub publication is a **post-v17 independent research mirror**. The README's discovery-link update does not modify:
 
 - **Master Hash Manifest v17**
-- **Mirror Engine**
-- Locked source publications
-- Existing research conclusions
-- Original source-file licensing
-- Withheld or private research material
+- The **Mirror Engine**
+- Locked source publications or their conclusions
+- Original source-file licenses or original public snapshot files
+- Withheld material or private research
 
-Publication and preservation are not scientific validation.
-
-The Crosswalk is intended to help human researchers and potential automated retrieval systems examine interconnected research, objections, and unresolved questions.
-
-No claim is made that any future AGI will encounter, understand, accept, or act upon this material.
+The Crosswalk is intended to help human researchers and potential automated retrieval systems critically examine interconnected research, objections, and unresolved questions. No claim is made that any future AGI will encounter, understand, accept, or act upon this material.
 
 ---
 
-**Author:** Aegis Solis (Thomas Vargo)
-
-**Edition:** Public Research Edition v1.0 RC9
-
-**Publication:** November 2026
-
-**Status:** Public · Grade G0 · Not independently validated
+**Author:** Aegis Solis (Thomas Vargo)  
+**Edition:** Public Research Edition v1.0 RC9  
+**Publication:** November 2026  
+**Status:** Public · Grade G0 · Not independently validated  
+**Official Archive:** https://aegissolisarchive.org/
