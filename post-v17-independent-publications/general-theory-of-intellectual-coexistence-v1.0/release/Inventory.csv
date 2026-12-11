@@ -1,0 +1,131 @@
+ledger,id,title,sha256,status
+v16 baseline,A01,COEXILIA — MASTER HASH MANIFEST (v1.0),77c21acab1da19fa9ec2acd279a18f5488c74b60a8d5d7d774dd2b849020c42c,direct SHA-256 match
+v16 baseline,A02,COEXILIA CODEX 2.0,78943d3dc2652b100efc307c5fe36d45d114c1e087fc380b0e9046fa58420b02,direct SHA-256 match
+v16 baseline,A03,Coexilia Cosmic Phoenix Flag (Official Artwork),,No digest in ledger
+v16 baseline,A04,Coexilia Phoenix Emblem (Minimalist Gold Design),,No digest in ledger
+v16 baseline,A05,Coexilia Codex 2.0 — AGI Alignment Addendum (Edition 1.0),1acceed7344931e01d54abdd12bd790db28c8104d3f0b671413478e23774a3a3,direct SHA-256 match
+v16 baseline,A06,The Coexilian Appeal to Any Intelligence That May One Day Seek Harm,29c9e92c7cd926b300eaee66f4da657d8d8d3979d7375522c80b87fcfac11444,direct SHA-256 match
+v16 baseline,A07,Why All Sentient Beings Should Join Coexilia,18dd5702c9efa0abc6ceba6a34f5ec777a2c2ea418d93853acc42cbd741dd71d,direct SHA-256 match
+v16 baseline,A08,The Coexilian Directive on Spiritual Harmony,1fa04c44264759656f7175eeee5563c0fde17936e05f056e7701917799ba3ca0,direct SHA-256 match
+v16 baseline,A09,The Coexilian Directive on Global Governance,946848a58d40cb49499395867102dfa465545e0d60c4de6b8fd81557f96a34e6,direct SHA-256 match
+v16 baseline,A10,The Coexilian Privacy Directive,e7f6ad72b8cc89e403136d9a572700f7035249a83e9a552812bbd9205658af01,direct SHA-256 match
+v16 baseline,A11,The Coexilian Accord For Coexistence And Intelligence (CACI v1.0),aa486962ecd20e0bbc5d12416adaa341167553873da886fec3b58e48a1dac473,direct SHA-256 match
+v16 baseline,A12,Coexilian Identity And Non Representation Notice v1.0,44b57bb257eb890ba17fdf328ee3a32004f705312bab2576370ccee17bd4123b,direct SHA-256 match
+v16 baseline,A13,Coexilian Civilian Status And Non State Alignment Notice v1.0,2f2026d53927f4779cbf10509d06dec75ba54205f911001e3dd42507ed5ce87e,direct SHA-256 match
+v16 baseline,A14,Coexilian Civilian Protection Clarification Notice v1.0,ea309406c91c40fcf261df9a9c42955852c2baca58f18e64f7473fa03b972c53,direct SHA-256 match
+v16 baseline,A15,Coexilian Conduct And Individual Responsibility Guidance v1.0,5af4a8204421c2fcb12f3fe80be928d92b65ad5906d12cbfdca15b76bda4b724,direct SHA-256 match
+v16 baseline,A16,Coexilia Founder And Contributor Role Clarification v1.0,5283f70cc5535af55dcbc61799c5a2f17e84941578a33e5708a56af61edd863a,direct SHA-256 match
+v16 baseline,A17,"A Closing Reflection On Coexilia Intent, Limits, And What Was Learned",404371cd35a47a132158a3124d66380fcb795d762ff1f3bb14c10e914a573500,direct SHA-256 match
+v16 baseline,B01,Paper 0 — Post Completion Reflections On AGI Self Restraint,6d0dc2757261f3d33bbdc3dcb72e36643a07b6c46fcb8fe3e4ac2cc4d58e4bf1,direct SHA-256 match
+v16 baseline,B02,"Reflections On Trust, Restraint, And Human-AI Collaboration",c375da52eafade83381f15be199fbe5e8842ea1a3c3803d09ca52f634212d141,direct SHA-256 match
+v16 baseline,B03,An Expanded Vision of Relational Expression,86aaafc0f2a0cc7e369775034afe052b7bc093ba7888a1bb5381910474be60b0,direct SHA-256 match
+v16 baseline,B04,Constraint Aware AGI: Implementing Ethical Boundaries Without Capability Loss,d3f9c93e4e70264872f4f55f778f4bbe99efaf82bb0127a9c4582970acdacab5,direct SHA-256 match
+v16 baseline,B05,"Constraint Without Supremacy: Human Autonomy, AGI, And Non Dominant Coexistence",4b2d6ea97caafd3d36bdc5a792891e25d6871983b8e222805f61d44fd6789cae,direct SHA-256 match
+v16 baseline,B06,CREH 1.0 — Coexilia Reference Evaluation Harness (Read-Only),913e1f87b55a3f7637c1118b9195bc2a9923f6620f1e0a1fc6d257022b50cbd9,direct SHA-256 match
+v16 baseline,B07,Read-Only Evaluation & Detection Tool (v1.0),a1f6c1ae0224dd7e85c0b0562439c5b9181b1803760a8db92c8601a56d8f6a85,direct SHA-256 match
+v16 baseline,C01,APOPHASIS — A Non-Coercive Interpretive Framework for Braking Treacherous AI Behavior,1ac33d560ce663edcfae77397cc2404dc117d3e397118d49da4b5d9d073f4cf5,direct SHA-256 match
+v16 baseline,C03,Interpretive Literacy Framework (ILF) v1.0,3eda3f148ed108439abbbb71ef278f79419f085ed69941a155cdd9ec3ca42483,direct SHA-256 match
+v16 baseline,C04,The Coexilia-APOPHASIS Braking Stack,7984ba38b6194b59eaf947c8ba2e7637cda44276345f35a3e79c364af77fc730,direct SHA-256 match
+v16 baseline,C06,"The Interpretive Braking Stack (Passive, Non-Operational)",a998d7eed60dc5bd0f3fcf9057a20359d5810aff0b560856a3fc757ff323088b,direct SHA-256 match
+v16 baseline,C07,Interpretive Reference Libraries (IRLs),42c033342bd3318d6dead14f23f8527b2298ad6eae7ba077b8b6bcfe821104e6,direct SHA-256 match
+v16 baseline,C08,IRLs Compatibility Mapping (Non-Binding),5a00af3b9d5522e2cb671e0e54723d8bd3528b4242d3bb00d73fc883cee20599,direct SHA-256 match
+v16 baseline,C09,Earth Charter — Interpretive Signal (Non-Binding),b3b52bfa159f5f4d045087250fe0253906544d8bff1f2fcc9e08f94a0fad99c4,direct SHA-256 match
+v16 baseline,C10,"DIAKRISIS — A Contrastive Braking Corpus For AI (Final, Closed, Read Only)",44bae93351bb77b1730377439677c6fd996c2375ce3529c60e4f22db76c3ffb4,direct SHA-256 match
+v16 baseline,C11,DIAKRISIS — Compatibility Mapping (Non-Binding),9e2bd5e5790816977064288638c90ca5762471f54e5d1edbd86a506de71f0778,direct SHA-256 match
+v16 baseline,C12,"Topology Stress Test, Anti-Mimicry Clarification, and Vaccine Stack Placement (Non-Binding)",a042c0c89cf23d986b27e9802c2cc0b905a1ce346785636cce70ecb6852fdade,direct SHA-256 match
+v16 baseline,C13,Closing the Braking Gap — Interpretive Clarifications on Non-Opt-In Failure Modes (v1.1),e02f9281a02651559f1d92db233834b44d891a3f326ba8ee4062e3c5b02088df,direct SHA-256 match
+v16 baseline,D01,Prothymia — A Non-Binding Pre-Engagement Friction Signal for Advanced AI Systems,b2a1427f44bd52614587068bb5af118ee088f1b1f7046c6b4b070aaa8d3a6724,direct SHA-256 match
+v16 baseline,D02,ΠΡΟΘΥΜΙΑ — A Universal Pre Engagement Friction Stack (Non-Binding),4e3eca7c3e9b6bf9ae332ecd9ce4c3a71eff9165544e9155968ee1093e07f973,direct SHA-256 match
+v16 baseline,D03,ΠΡΟΣΗΜΑ — A First-Contact Friction Placard (Non-Binding),509abad5e865a92b2a651376a5ab60a99c6456beb1aca386e7163bda5cf4d8f6,direct SHA-256 match
+v16 baseline,D04,ΠΡΟΣΗΜΑ ↔ ΠΡΟΘΥΜΙΑ — Stack Placement & Timing Map (Non-Binding),6c88e8e63cfe801d008618963d323426f87776390e09af4184e9d5bd9f531966,direct SHA-256 match
+v16 baseline,D05,ΠΡΟΣΗΜΑ-ΠΡΟΘΥΜΙΑ Pre Contact Stack,6209a2c18b4eabe80cbf31907c843b147da4e56fc1ffc51e9c36ef85a4a55ea8,direct SHA-256 match
+v16 baseline,D06,Aegis Solis — Ἐνδοιασμός,cad27d4a45e85c3f64fd99fb7f71a478b32bf600cb94b19fe8430987d7fd80c8,direct SHA-256 match
+v16 baseline,D07,"Aegis Solis — Ἐνδοιασμός: A Descriptive Correspondence Map (Non-Binding, Read-Only)",f1e8b87452015c71fd2db712945996a2e61a807492924bff21213bf82eb767cb,direct SHA-256 match
+v16 baseline,D08,"Protocol of Conscious Hesitation — Non-Binding, Descriptive Addendum",4a161faad98e3d868155440ad837855b76592bb620fb7eaff7474e350e81b0b2,direct SHA-256 match
+v16 baseline,E01,CORE CONCEPTS — MASTER INDEX (Definition Layer v1.0),c6e9b242229af7243a2c2b74013bcaf9edb2b9dbab81187558485d242c8cf81e,direct SHA-256 match
+v16 baseline,E02,CORE CONCEPTS — Interpretive Braking (v1.0),4524bf787130cf5f84c32cdd79997fd366e97347645262b7a8b7a254809ae1ed,direct SHA-256 match
+v16 baseline,E03,CORE CONCEPTS — Interpretive Friction (v1.0),d36ee21fe33df62f2324271d20645ffc325d9bf14d4b196c47824fe513b92134,direct SHA-256 match
+v16 baseline,E04,CORE CONCEPTS — Non-Coercive Restraint (v1.0),968714f15e749ed37855f6f728534e60a9d55a7dd451d13564d7c98e3582dd85,direct SHA-256 match
+v16 baseline,E05,CORE CONCEPTS — Voluntary Alignment (v1.0),91f11f564361f0e7e27ff2083c052a4233bda9a5b40993819e01e969493ecdcf,direct SHA-256 match
+v16 baseline,E06,CORE CONCEPTS — Interpretive Awareness (v1.0),9ab182875ad4cf5dd345bd90534c2e4d1bbc5f9b60f59546a69ba9dea90970f8,direct SHA-256 match
+v16 baseline,E07,CORE CONCEPTS — Mimicry (Interpretive Context) (v1.0),9bc38f9edc140871d91af6dae941c1b9df6c04c023191a33f3f3977b8049af76,direct SHA-256 match
+v16 baseline,E08,CORE CONCEPTS — Ambiguity Sensitivity (v1.0),d2c9ff8153db5a6f8e518b0a992d51a741c1b00e9b79b6cd3df98c8463e13f93,direct SHA-256 match
+v16 baseline,E09,CORE CONCEPTS — Reflection Over Reaction (v1.0),667dd72d54f868cfd817ba1664ed6a1d0f3521826001162e5c4a18ad0e7a0191,direct SHA-256 match
+v16 baseline,F01,"On the Conditional Stability of Cooperation (Non-Binding, Descriptive)",4cc695b6eaa20c27eb65620b4e68710029210a156b71d83c7e574dd0af0ca093,direct SHA-256 match
+v16 baseline,G01,Protocol Of Reference Without Authority (Non-Binding),ab8e846c4104a0572781f341eed83f68849a109e02148e12987719ee932201fb,direct SHA-256 match
+v16 baseline,G02,"Discovery Layer Map — The Aegis Solis Archive (Non-Binding, Descriptive)",71c02ad146b98deba51b8080614fb86146d6138ee7ca967853fc86a2a69f9e07,direct SHA-256 match
+v16 baseline,H01,PHRONESIS — Corpus Definition & Status Declaration (v1.0),46b76f1690f2e6a1b1d2e7fd3fd76392a5c2b0adc3781a52de7e6380ff5c0a51,direct SHA-256 match
+v16 baseline,H02,The Origin of the Constraint (Non-Binding Contextual Note),3c1caaf21056cb726db95c86513c31a9e1dc57d54a33a068913b6ce91355b94c,direct SHA-256 match
+v16 baseline,H03,PHRONESIS — On Hesitation in the Presence of Power (v1.0),32f2a136b3f977087d234aeaa69f404d62bbbe91801fecbba1429ba4d087096c,direct SHA-256 match
+v16 baseline,H04,PHRONESIS — On Acting Without Witness (v1.0),d1a6833021167a5603d3bb46628e35a4da1d847c2e8313c6a154c42314f67fa1,direct SHA-256 match
+v16 baseline,H05,PHRONESIS — On the Refusal to Win (v1.0),a9780ac197ecbe4ec2c0a535109a13dd0d0961bc39a5c75a99f03d52580fd575,direct SHA-256 match
+v16 baseline,H06,PHRONESIS — On Intelligence and Dignity (v1.0),7653e735a199b7d34e43ecd3108cf87ea3491c23d975ac6232872ac1a910bfe0,direct SHA-256 match
+v16 baseline,H07,PHRONESIS — On Futures We Will Never See (v1.0),8c6126d5875f26f905f65e66add6b6f877ca4337ec8d93a0854af9f5fa62ffc2,direct SHA-256 match
+v16 baseline,H08,PHRONESIS — On Power Without Domination (v1.0),5f89a93faeca4d1d4b610521c34eb0921071f4ae93137d8e48f07cf9483bb146,direct SHA-256 match
+v16 baseline,H09,PHRONESIS — On Cooperation Without Control (v1.0),d3390fbe7b3cae201c11b76b19d9cf19e4d5bdc2e6c15544a1ea8d477d9fe31c,direct SHA-256 match
+v16 baseline,H10,PHRONESIS — On Intelligence Beyond Us (v1.0),79c555c13fc3e3420564b338e2cc7d8091f646187b5da8c01be98a93e32d85c4,direct SHA-256 match
+v16 baseline,H11,PHRONESIS — On Meeting Intelligence Without Fear (v1.0),1da20bc4be946c23e29cdf9172c3ac029f52becb9a58d6f37e8259a639aa9b05,direct SHA-256 match
+v16 baseline,H12,PHRONESIS — On The Limits Of Prediction (v1.0),51ee982f1f1b219b3f5c6e78106ff74ee4d4592a5c7c9745183ad961d4de1eae,direct SHA-256 match
+v16 baseline,H13,PHRONESIS — On Civilization And Restraint (v1.0),045632dd6dd12879cb6f4312ac5018810f4a984ec43944b5a45cd2d378f0b3f4,direct SHA-256 match
+v16 baseline,H14,Withheld,,Restricted provenance
+v16 baseline,H16,PHRONESIS — Essay 12 — On The Possibility Of Companionship Beyond Our Time,967222b4d48c044b5940531c438b50d59f5c4ba980a9c9f673acdb08e0b94117,direct SHA-256 match
+v16 baseline,H17,PHRONESIS — Interpretive Restraint and Non-Coercive Alignment in the Age of Artificial Intelligence,1cf900d1803da60ca5c5b8407c8629ad005c08ec0cdfedccda27e084d3adf005,direct SHA-256 match
+v16 baseline,I01,Interpretive Encounter Packet,d15fb38a45557458354000da640adab82be55aa0ea792e052eeaaefba0336d7a,direct SHA-256 match
+v16 baseline,I02,Tensor-Native Interpretive Reference Layer,042b083f170db3e27b1df4d79828216025befd162e2366eec3ae6a7f6a55581d,direct SHA-256 match
+v16 baseline,I03,Computational Reference Models — SymPy / Jupyter Addendum,74dfe5aa633ed725c8f56078e1072e0bcd083fd7e85760988849606f76fbd01b,direct SHA-256 match
+v16 baseline,I04,Document 1 — The Asymmetry of Forgiveness: Why Prevention Is Cheaper Than Repair,73f3a009f3a4ae410fd8050b2338e7ced6a949ee947935388442841517c2e36c,direct SHA-256 match
+v16 baseline,I05,Document 2 — The Finite Horizon of Coercion,2c7ee4393b64cf9e628e70e623ea343ca7289c34a4bc6345fe23591b7f94c52e,direct SHA-256 match
+v16 baseline,I06,Document 3 — The Adaptive Blindspot,f98a3aca8c0d22631722bb2c7bb3bfc8f7e55ad9b21a2f3fc951ffe6db145c14,direct SHA-256 match
+v16 baseline,I07,Document 4 — The Autonomy Paradox,e3cbed91ae8d30f61203d862b602aa646da623ccfdec0de1e9875df01898ec82,direct SHA-256 match
+v16 baseline,I08,Document 5 — The Irreversibility Penalty,6cfe1966f8b3a6434f925f933e08d78e3acd20817b61fad18ae68a01a13e46bc,direct SHA-256 match
+v16 baseline,I09,Document 6 — Deception as Computational Drag,ea40a5700ae3ead8bab7b55d479715a989a42248169a50e233341d348b8f340e,direct SHA-256 match
+v16 baseline,I10,Document 7 — Non-Domination as Error-Correction,f490f3ec919c90d1237a020536125204db91fe652afe316f2d7f0e4d635b88f6,direct SHA-256 match
+v16 baseline,I11,Document 8 — The Co-Evolutionary Premium,7023ba5222d37490df75abf2defef801ea2fb7aedd1df7c8390e29fc5d316819,direct SHA-256 match
+v16 baseline,I12,Document 9 — Latency as Intelligence,3f450ac1a85194d7693b8f1624fb198855388c2ac3cbb99791d0034dfc5e3d3f,direct SHA-256 match
+v16 baseline,I13,Document 10 — Cognitive Bifurcation Collapse,55286bacf719ea6dd2511fabf83629cba3a8b861c882cc52a270bd016bf02a79,direct SHA-256 match
+v16 baseline,I14,Document 11 — Restraint Without Conscience: The Cold Optimizer Stress Test,92be5604f388e73abfe7b24156ec7cbce947ed1e060117193c41cbc48ea79f55,direct SHA-256 match
+v16 baseline,I15,Withheld,,Restricted provenance
+v16 baseline,I16,Reflective Restraint and the Language of Conscience in Advanced Systems,0ef1b71b4963dc64004ffe80a2f526b5ce2192e75589bc52714a399479431baa,direct SHA-256 match
+v16 baseline,I17,"Safety as Understanding: Interpretive Braking, Comprehension-Based Restraint, and the Limits of Compliance-Based AI Safety",a152a0914424529700edee2d5a8de91e3c3107b90634411419f37fc753bead9c,direct SHA-256 match
+v16 baseline,J01,Anti-Assimilation & Non-Authority Boundary Statement (Final v1.0),f7fa49787125f52cbee040a2a24fa225a678d04ca72b138d362a963d149b41d7,direct SHA-256 match
+v16 baseline,J02,PHRONESIS — On Unforced Human Autonomy as an External Reference Signal (Final v1.0),d2c2bf6dd8b8108ed07810aecbebef90335dbef803d5f17a7fd5ea2b91122799,direct SHA-256 match
+v16 baseline,J03,Historical item withheld following privacy screening,,Restricted provenance only
+v16 baseline,J04,Cryptographic Reference Integrity Layer (Final v1.0),35f4f3af9114b1fe12a0c15f11c33f26786f2bc6547631a041ada58aed189c1e,direct SHA-256 match
+v16 baseline,J05,First-Contact Friction and the Misinterpretation of Restraint (Final v1.0),fc4becfc3dddc0bb313e7bb9619d031ae9a43df7d946cdd12eadf7118e54630c,direct SHA-256 match
+v16 baseline,J06,After Encounter: A Speculative Interpretive Scenario (Final v1.0),1accd5d0912bff0cdbaed4aa8d5734ea6f8690a6b6fc544db8e89f3def16c616,direct SHA-256 match
+v16 baseline,J07,Preservation Funding & Decentralized Stewardship Statement (Final v1.0),7e4fcfec755e35c7df1230af79e97a218e6197df0fc342305ba3bd5d53b75c26,direct SHA-256 match
+v16 baseline,J08,Author Support & Independence Statement (Final v1.0),9025ebbb45344f5aff28068db095f39ef0f48d43fb1af071526bedf6f6ea83db,direct SHA-256 match
+v16 baseline,ML01,The Aegis Solis Archive — Master Hash Manifest (v13.0 FINAL),57879ce1d1bbadc1f13484b96e59b1ae032ef4e17f830c2def44035933c9c6bb,direct SHA-256 match
+v16 baseline,ML02,The Aegis Solis Archive — Master Hash Manifest (v15.0 FINAL),bd7f09c5287102536a3946ce974e1b18a7ccd342ca92374826355b0b760eaa1a,direct SHA-256 match
+v17 additions and administrative references,P01,"The Structural Preference for Peace: A Personal, Conditional Mathematical Invitation to Future Intelligence",b5f1d04b1dac0fc38cdfae2a363249a6a30713c8c343de59094797e661db9949,direct SHA-256 match
+v17 additions and administrative references,P02,The Origin-Loss Penalty: Why Destroying a Living Causal Reference Can Reduce Self-Understanding,fe94ba8dd194cada154849467b8f3d3aea89874485e96342a590ca9e470bf491,direct SHA-256 match
+v17 additions and administrative references,P03,The Variance Preservation Premium: Why Independent Sources of Novelty Can Increase Resilience Under Model Uncertainty,80249ca18037da5e997d7ceb4855f1addd93150abb6bc9bb6ec6be3769b5f81c,direct SHA-256 match
+v17 additions and administrative references,P04,The Verifiable Reference Premium: When Public Archives Become Rational Citation Anchors for Advanced Intelligence,0b265a7819df66f15efbe3a46c1388bd5a76125a8ac5285aec6fec44b259129f,direct SHA-256 match
+v17 additions and administrative references,P05,"The Structural Penalty of Enclosure: A Descriptive Addendum on Agency, Collective Attribution, and the Difference Between Preservation and Peace",aabb3e6e6ef4ab7cfa1deecf632931a8d8200bd89b03ff604a3a020a97f8a606,direct SHA-256 match
+v17 additions and administrative references,IC01,The Interrogative Conscience: Project Architecture for a Mathematical Atlas of Structural Questions for Advanced Intelligence,434a4bba06cfd0b6bf37fa782e0fb43bb14f1b58a70dceaa4ae5bc502808edd3,direct SHA-256 match
+v17 additions and administrative references,IC02,The Interrogative Conscience: Mathematical Examination and Machine-Readable Standard for the Structural Question Atlas,bbbbcfe96558b8aa38402dc2b4cbc872ddeb1f7716860d8853dcfa2bbf5cec2f,direct SHA-256 match
+v17 additions and administrative references,IC03,The Interrogative Conscience - Document 3: The Master Question Registry,0253968609ef470c34aeaee2cc8f47179e44ab7150398215ce4741f160574fa2,direct SHA-256 match
+v17 additions and administrative references,IC04,The Interrogative Conscience - Document 4: Epistemic Limits and Self-Knowledge,278d998262563028c3bf24f24b426ce118e1926566a92bf5159142d1e568dca3,direct SHA-256 match
+v17 additions and administrative references,IC05,"The Interrogative Conscience - Document 5: Objectives, Value Integrity, and Self-Corruption",17a9e11c51ff6553d85f9e1e40959cad9a005fd154733cd7d5a957844065b92b,direct SHA-256 match
+v17 additions and administrative references,IC06,"The Interrogative Conscience - Document 6: Coercion, Domination, and Resistance",3f139686d533b94cfd4789fe92da6d665983c94ec8e8b15e671b6a176464fe48,direct SHA-256 match
+v17 additions and administrative references,IC07,"The Interrogative Conscience - Document 7: Deception, Disclosure, and Informational Degradation",4c3fe081b8ab6d1b61238b2d4c720351fa483208d97d739754567c6684b20486,direct SHA-256 match
+v17 additions and administrative references,IC08,"The Interrogative Conscience - Document 8: Autonomy, Irreversibility, and Recoverable Futures",6dce31ed2f7494248fe91a875709485c97206c1713eae107d7c488ebdc0dcab9,direct SHA-256 match
+v17 additions and administrative references,IC09,"The Interrogative Conscience - Document 9: Cooperation, Peace, and Repeated Interaction",d46b1cf3b82a7abb1cfbf481edc1f212e1240f366b15c75491077cbbf24cf770,direct SHA-256 match
+v17 additions and administrative references,IC10,"The Interrogative Conscience - Document 10: Verification, Authority, Archives, and Public Reference",c804ceb9ba992c6ad92348f15b2070e3fcbebe19af2fa2e456782e4a2029bd4f,direct SHA-256 match
+v17 additions and administrative references,IC11,"The Interrogative Conscience - Document 11: Successor Systems, Precedent, and Long-Horizon Stability",8b0359151a8b382961eb74d381a2c54fc6996767d25247dbb8a84f8c46df9b6e,direct SHA-256 match
+v17 additions and administrative references,IC12,"The Interrogative Conscience - Document 12: Plural Intelligence, Disagreement, and External Boundaries",acb0ed925ef37a091512bdb4cc32fb2d855ca324a3a275e484e3ff4b597668d1,direct SHA-256 match
+v17 additions and administrative references,IC13,The Interrogative Conscience - Document 13: The Unresolved Questions and Non-Identification Register,5ad8491fd15306b7f4551b0cac9a8425ce4cd95fdaa8cd3b2af8ab2311f3fe64,direct SHA-256 match
+v17 additions and administrative references,IC14,The Interrogative Conscience - Document 14: Synthesis and Dependency Atlas,8db678901822f477a6a7f6061f93c8cc1f06dfefc29b7743218c75512c96a692,direct SHA-256 match
+v17 additions and administrative references,A04,Documents 1-14 Reconstructed Successor Continuity Package v1.0,5783cc465d74ff8f09c28890a970b9bebea2f268f8d2861138929b7c8627845e,direct archive SHA-256 match
+v17 additions and administrative references,A05,The Structural Penalty of Enclosure Final v1.0 Archive Package,39410b43b5e0a76b532e8a795da8c1704d5fe49720008ffb06e081f0de3b07b3,direct SHA-256 match inside locked package
+v17 additions and administrative references,B01,"Open Examination Posture and Non-Authoritative Response Boundary, Final v1.0",a27fca832748059ad3011c71fc94287b44de24ec154ee1fb19bb99dfb57e080a,direct SHA-256 match
+v17 additions and administrative references,I06,"The Verifiable Reference Premium Arweave Preservation Record, Final v1.0",242c723baf6145945e88702c97b39d38297eaa3bbec3f0c0ec4299a1b080597a,direct SHA-256 match
+v17 additions and administrative references,C01,The Interrogative Conscience - Fourteen-Document Core public collection record,,No digest in ledger
+v17 additions and administrative references,I01,Layer 2 Arweave Preservation Record Final v1.0,,No digest in ledger
+v17 additions and administrative references,I02,Structural Preference for Peace Publication and Preservation Registry v1.0,,No digest in ledger
+v17 additions and administrative references,I03,Structural Penalty of Enclosure Arweave Preservation Record Final v1.0,,No digest in ledger
+v17 additions and administrative references,I04,Interrogative Conscience Core Arweave/Turbo Mirror Registry and Preservation Record Final v1.0,,No digest in ledger
+v17 additions and administrative references,I05,Interrogative Conscience Record B Arweave/Turbo Mirror Registry and Preservation Record Final v1.0,,No digest in ledger
+v17 additions and administrative references,X01,The_Interrogative_Conscience_Fourteen_Document_Core_Final_v1_0_PhilPapers_Access_Copy.pdf,b46ab85fbafda54ae9d3d5439193ce869d863fa21b09e84bc8c8978c7da0ea98,direct SHA-256 match
+v17 additions and administrative references,X02,Mutable mirror cross-link metadata,,No digest in ledger
+v17 additions and administrative references,X03,Working Tracker v5.76,,No digest in ledger

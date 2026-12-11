@@ -1,0 +1,11 @@
+# Historical classifications and dependencies
+
+| Claim | Decision and boundary |
+|---|---|
+| URC-1 | Verified for finite-alphabet repeatable blocks under one persistent model. Arbitrarily many possible models are allowed. Positive separation of the two closures is necessary and sufficient for uniform reliability. Predecessor FL-2 instead characterizes the first nonzero advantage for finite lists. Pairwise distinct laws give no uniform rate over a family with touching closures. |
+| URC-2 | Verified including nonclosed classes, likelihood ties, zeros, one-sided tilt endpoints, zero exponent and perfect one-block separation. The proof uses typewise GLRT bounds and a separate simple-pair overlap converse. It requires a fixed class and block law as the stakes or sample count vary. |
+| URC-3 | Verified for an optimally chosen deterministic count and a linear, undiscounted resource price. The adaptive impossibility holds under the submitted uniform expected count. UC-5 weakens the budget assumption for its negative direction. The fixed-count leading price is not an adaptive converse. |
+| UC-4 | Proved. Optimized worst-case overlap of the convexified timely *whole-record* model families characterizes uniform consistency and both error exponents for arbitrary finite-record audit designs. This is the sharp finite-risk bound of FL-1 applied before optimizing the audit. |
+| UC-5 | Proved. Matched-history coupling gives a nonasymptotic error-power obstruction involving expected cumulative conditional TV. One-sided uniform tightness suffices for touching IID model classes. The result is a coupling argument, not a replacement for the more informative KL cost lower bound on well-separated pairs. |
+| UC-6 | Proved. Weak discount of the actual benign opportunity changes the leading effective price to $c+Da\tau_D$ and scales the relevant log stake by that price. Sharp for deterministic counts with undiscounted resource accounting and a fixed positive Chernoff index. No priority claim. |
+| FL-1–7 and ROR-1–3 | Retained with all original assumptions. All pre-URC files, including the earlier pre-ROR independent record, are preserved separately. The finite attainment of unlimited-horizon regret and the false-approval price threshold concern a different exact stopping experiment from URC. |

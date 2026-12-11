@@ -1,0 +1,12 @@
+antecedent,successor,role
+Hellinger data processing,GL2-1,output of a binary decision yields tight feasible risk boundary
+Z-K1/2,GL2-1,independent or pathwise bound supplies s
+GL2-1,GL2-2,necessary safety obstruction; not sufficient
+S-1/4 and PC-1/5,GL2-2,separate true safety and public privacy constraints
+GL2-1,GL2-3,fresh stage decision loss under stated order of moves
+ICR-1/2,GL2-3,alternative lower bound on stage loss
+EIL-1/2/4,GL2-3,verified restoration and viability equations
+GL2-3,S-3,incentive test separately required for voluntary equilibrium
+Gaussian entropy and team cost,GL2-4,complete the square and bound reconstruction distortion
+CDS and H-1,NF-1,disconnected terminal growth; no inferential budget dependency
+F-2,Z-M,"mean map only, escape rates not inherited"

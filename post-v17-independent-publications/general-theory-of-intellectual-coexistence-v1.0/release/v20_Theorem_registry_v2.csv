@@ -1,0 +1,63 @@
+id,origin,review_disposition
+Z-K1,Claude,definition; separate path and joint budgets
+Z-K2,Claude,proved adaptive bound
+Z-K3,Claude,classical independent equivalent product theorem
+Z-K4,Claude,sharpened by GL2-1; epsilon domain and actual test needed
+Z-K5,Claude,partial reduction only; survival and value need additional assumptions
+Z-E1,Claude,variance formula verified; count lattice
+Z-E2,Claude,verified fixed-gain error model
+Z-E3,Claude,variance diagnostic only; endpoint direct
+Z-E4,Claude,stationarity side corrected; nonsingular/no immigration for extinction
+Z-E5,Claude,conditional on suitable mixing and entropy regularity
+Z-E6,Claude,adverse comparisons retained
+Z-L1,Claude,qualified selection; iff refuted
+Z-L2,Claude,correct fixed-center normal asymptotics
+Z-L3,Claude,strict inequality fails at zero; no adaptive-center proof
+Z-P1,Claude,conditional and constant-slope regressions distinguished
+Z-P2,Claude,requires genuine independent calibration
+Z-T1,Claude,corrected coding assumptions; strengthened GL2-4
+Z-T2,Claude,small-error asymptotic only
+Z-T3,Claude,one-shot enforcement model only
+Z-D1,Claude,known coding/observability facts; consistent alternatives require common observable
+Z-D2,Claude,urn exposure proved for one fresh audit per fact
+Z-D3,Claude,speaker invariance conditional on same witness and footprint
+Z-D4,Claude,adverse regimes retained
+Z-C1,Claude,IID holdout; marginal stationarity insufficient
+Z-C2,Claude,bounded mass-weighted value
+Z-C3,Claude,observational-equivalence impossibility
+Z-C4,Claude,two-point obstruction; universal iff rejected
+Z-G1,Claude,marked-arrival expectation under integrability
+Z-G2,Claude,eventual monotonicity refuted; afterglow requires steady prehistory
+Z-M1,Claude,clipped and capped numerical chain distinguished
+Z-M2,Claude,finite estimates only; N6 numerical failures
+Z-M3,Claude,open escape exponent
+Z-M4,Claude,Bernoulli product estimate verified
+Z-B1,Claude,approval margins transitive; no feasibility guarantee
+Z-B2,Claude,incentives conditional on exposure; rights binding
+V1,Claude,363/960 independently reproduced
+ICR-1,ChatGPT,finite-block lower bound
+ICR-2,ChatGPT,optimized lower bound; asymptotic coding under deadline
+ICR-3,ChatGPT,full-support late query converse
+EIL-1,ChatGPT,exact threshold for observed-state discounted MDP
+EIL-2,ChatGPT,optimal state values; slack identity
+EIL-3,ChatGPT,sufficient acquisition-loss certificate
+EIL-4,ChatGPT,viability exclusion for unsafe reachable loss
+PC-1,Work,sharp necessary and sufficient theorem; binary class finite experiment
+PC-2,Work,exact private safe payoff; finite priors and menus
+PC-3,Work,uniform sequential separation; fresh conditional states and persistent class; exponent bound may be loose
+PC-4,Work,exact multi-class inference LP and separation; visible action and lawful randomization; coalition order matters
+PC-5,Work,exact utility and disclosure frontier; finite two-class menus; safety remains hard
+EC-1,Work,exact mean-error threshold; scalar independent innovations and exact readings
+EC-2,Work,exact tail threshold; stationary signal-independent access
+EC-3,Work,exact balanced calendar; finite freely scheduled audits
+DC-1,Work,sharp communication lower bound; uniform independent state patterns; prefix-free code
+DC-2,Work,exact audited score identity; proper logarithmic scoring and ignorable verification
+NT-1,Work,sharp local linear stability threshold; positive systems; global bound sufficient only
+NT-2,Work,exact collective bistability separation; symmetric two-department model; organizational inference limited
+NF-1,Work,typical terminal growth coefficient; disconnected groups and inherited small deviation tails
+DY-1,Work,exact viable policy comparison; common state and defined continuation value
+DY-2,Work,exact growth threshold; additive disjoint tasks and independent delivery
+GL2-1,v2 consolidation,sharp minimax envelope and both cost certificates
+GL2-2,v2 consolidation,finite safety LP and threshold obstruction
+GL2-3,v2 consolidation,"coupled generation, testing, costs and optimized restoration"
+GL2-4,v2 consolidation,Gaussian total-transcript converse

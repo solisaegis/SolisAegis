@@ -1,0 +1,24 @@
+T3 independent split-cube minimax and zero-cap capacity: 945 exact comparisons
+T8 w1 1/20 interval 0 3/955 feasible True
+T8 w1 1/2 interval 215/767 24/275 feasible False
+T8 w1 1 interval 465/517 49/50 feasible True
+T5 0.2 0.6 500 -1.0 rho 0.82899437 normal 0.84134475
+T5 0.2 0.6 500 0.0 rho 0.49769367 normal 0.5
+T5 0.2 0.6 500 1.0 rho 0.16682651 normal 0.15865525
+T5 0.2 0.6 5000 -1.0 rho 0.83808261 normal 0.84134475
+T5 0.2 0.6 5000 0.0 rho 0.49924336 normal 0.5
+T5 0.2 0.6 5000 1.0 rho 0.1624157 normal 0.15865525
+T5 0.2 0.6 50000 -1.0 rho 0.8404016 normal 0.84134475
+T5 0.2 0.6 50000 0.0 rho 0.49975829 normal 0.5
+T5 0.2 0.6 50000 1.0 rho 0.15984661 normal 0.15865525
+T5 0.45 0.85 500 -1.0 rho 0.82624192 normal 0.84134475
+T5 0.45 0.85 500 0.0 rho 0.5015296 normal 0.5
+T5 0.45 0.85 500 1.0 rho 0.16834054 normal 0.15865525
+T5 0.45 0.85 5000 -1.0 rho 0.83788531 normal 0.84134475
+T5 0.45 0.85 5000 0.0 rho 0.50050114 normal 0.5
+T5 0.45 0.85 5000 1.0 rho 0.16300598 normal 0.15865525
+T5 0.45 0.85 50000 -1.0 rho 0.83971813 normal 0.84134475
+T5 0.45 0.85 50000 0.0 rho 0.50016042 normal 0.5
+T5 0.45 0.85 50000 1.0 rho 0.1598425 normal 0.15865525
+T5 zero variance: 96 exact comparisons
+PASS

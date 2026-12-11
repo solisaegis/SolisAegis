@@ -1,0 +1,373 @@
+ledger,identifier,statement,disposition,assumptions_or_section,proof_or_source
+Early_master_results,MIC-M01,Historical selective recovery,historical formulation; see MIC_claims and original proof,Bounded alphabet; independent injective question | DHCH04,Theorem 1
+Early_master_results,MIC-M02,Finite mean discovery,historical formulation; see MIC_claims and original proof,"Normalized w(0)=1, (W), draw-history non-anticipating schedule | FTR04",Theorem U; Proposition U′
+Early_master_results,MIC-M03,Stopped discovery identities,historical formulation; see MIC_claims and original proof,Exact intensity and stopped extension; fixed ν | FTR05; FTR06,"Theorems Ψ, Ψ2, G; G1–G3"
+Early_master_results,MIC-M04,Path clock and limiting residual,historical formulation; see MIC_claims and original proof,Same model; fixed ν; X diverges in probability for convergence | FTR06,G4–G6
+Early_master_results,MIC-M05,Sparse-mark bridge,historical formulation; see MIC_claims and original proof,Distinct assayable candidates; independent marks; finite mean | UICM01; UICM02,§5; §4
+Early_master_results,MIC-M06,Permanent loss witness,historical formulation; see MIC_claims and original proof,Limited record and physically bounded samples | IPDL01,Eight-history optimum; fallback
+Early_master_results,MIC-M07,Causal emulation,historical formulation; see MIC_claims and original proof,"Match joint state, interfaces, kernels and verifier | IPDL02; PILOT01",IPDL02 Theorems 1–2
+Early_master_results,MIC-M08,Bayesian diagnostic value,historical formulation; see MIC_claims and original proof,"Specified prior, accuracy, fee and no expiry | CEIU01",Finite-horizon recurrence
+Early_master_results,MIC-M09,Nonidentification and regret,historical formulation; see MIC_claims and original proof,Indistinguishable transcript laws; specified loss | CEIL01,Theorems 1–2
+Early_master_results,MIC-M10,Countable tail and workload,historical formulation; see MIC_claims and original proof,"Singleton perfect probes, fee-free, no expiry, finite stopping | CEIL01",Theorems 3–4
+Early_master_results,MIC-M11,Finite expiring decision,historical formulation; see MIC_claims and original proof,Exchangeable equal harm and common hazard/fees | UICM01,Theorems 1–2
+Early_master_results,MIC-M12,Exact live-action frontier,historical formulation; see MIC_claims and original proof,"Singleton one-fault, common length-dependent survival, finite D and convexity for closed form | UICM02",Theorems 1–2 and §4 corollary
+Early_master_results,MIC-M13,Countable total regret,historical formulation; see MIC_claims and original proof,"Bounded positive net harms, nonnegative payoffs, common survival, no fees | UICM02",Theorem 3
+Early_master_results,MIC-M14,Deadline-free bridge,historical formulation; see MIC_claims and original proof,"G=1, fees=0, safe regret and per-type caps | PREP01",Integration audit: exact link
+CDS_dependencies,L-line,"K(s)~J s^(1/gamma); simplex, Chernoff and shifted-exponential bounds for T_n",PROVED (elementary),,Section 6.1
+CDS_dependencies,L1,Small-ball law -log P(S<=t)~(B/t)^(1/(gamma-1)); minima of m copies; exponential moments of minima,CLASSICAL (de Bruijn; Lifshits; Borovkov-Ruzankin) with self-contained proof,L-line,Section 6.1
+CDS_dependencies,L-fin,A<infinity and D<infinity a.s. for every schedule,PROVED,L-yule,Section 6.2
+CDS_dependencies,L-yule,Discoveries form a pure birth process with rates u_d in aggregate time; extension and passage times,PROVED (standard: Rubin construction plus Watanabe),,Section 6.2
+CDS_dependencies,L-Hconc,sup_d |nu H_d - log d| has exponential tails,PROVED,L-yule,Section 6.2
+CDS_dependencies,L-def,Rank-indexed i.i.d. clock arrays give the model's law; admission level e_q=ceil(q/b)-1 deterministic,PROVED,,Section 6.3
+CDS_dependencies,T1a,"Upper tail and moment bound with coefficient U, all non-anticipating schedules",PROVED,"L1,L-yule",Section 7.1
+CDS_dependencies,T1b,Lower tail with coefficient L for fair schedules; exponent 1/gamma,PROVED,"L1,L-yule,L-Hconc,L-def",Section 7.2
+CDS_dependencies,T3,Lower tail with coefficient L* for fair schedules,PROVED,"L1,L-yule,L-def",Section 7.3
+CDS_dependencies,R1,Synchronised local clocks up to the first failed round,PROVED,"L-Hconc,L-yule",Section 8.4
+CDS_dependencies,R2,Deterministic rank envelope for line ages,PROVED,"R1,L-def,L-Hconc",Section 8.5
+CDS_dependencies,R3,"Moderate excess: i.i.d. block variables, vanishing means, binomial control",PROVED,"R2,L-line",Section 8.6
+CDS_dependencies,R4,No big lines before the first failed round below e^{zh},PROVED,"R2,L-line",Section 8.7
+CDS_dependencies,R,Round-based schedules: P(|log D/k^(1/gamma)-U|>a)<=C exp(-c k^(1/gamma)),PROVED,"T1a,R1,R2,R3,R4,L-fin",Section 8.8
+CDS_dependencies,E,Hypothesis E holds in round-start and moving-denominator formulations,PROVED,R (internal good event),Section 8.9
+CDS_dependencies,RC,"Quantiles, all fixed moments, E log D/h and clock coefficients tend to U under round robin",PROVED,"R,T1a,RES",Section 9.1
+CDS_dependencies,Q,Sequential schedule: P(|log D/h - L*|>a)<=C e^{-ch},PROVED,"T3,L1,L-Hconc,RES",Section 9.2
+CDS_dependencies,W,"Typical coefficient: max U over non-anticipating, min L* over fair schedules",PROVED,"T1a,T3,R,Q",Section 9.3
+CDS_dependencies,M,"Exogenous mixture: typical L*, liminf normalized log mean >= U-c; fixed-p two-point weak limit",PROVED,"Q,RC,T1a",Section 9.3
+CDS_dependencies,RES,Digamma identity; Var R; Var Rbar decomposition; exponential moments; log-Gamma limit; round-robin first-round law and S_nu,PROVED,"L-yule,T1b",Section 10
+CDS_dependencies,STOP,Probability and expectation stopping certificates; share threshold is invalid,PROVED,L-yule,Section 11
+CDS_dependencies,H2,log D - K(nu k) tight under round robin,CONJECTURE (numerical support),R,Section 15
+CDS_dependencies,Qm,Sequential mean coefficient equals L*,CONJECTURE,Q,Section 15
+CDS_dependencies,O-int,Intermediate deterministic coefficients,OPEN,,Section 15
+CDS_dependencies,O-rate,Unequal-rate schedules,OPEN,,Section 15
+CDS_dependencies,O-branch,Random branching,OPEN,,Section 15
+CDS_dependencies,O-unif,Uniformity as gamma->1 or nu->infinity,OPEN,,Section 15
+CDS_dependencies,O-fluct,Fluctuation law and unscaled mean/median ratio,OPEN,,Section 15
+MIC_claims,MIC-M01,Historical selective recovery,model-specific written argument,Bounded alphabet; independent injective question | S01/DHCH04 Theorem 1,2
+MIC_claims,MIC-M02,Finite mean discovery,model-specific written argument,"Normalized w(0)=1, (W), draw-history non-anticipating schedule | S01/FTR04 Theorem U; Proposition U′",3.1
+MIC_claims,MIC-M03,Stopped discovery identities,model-specific written argument,"Exact intensity and stopped extension; fixed ν | S01/FTR05; FTR06 Theorems Ψ, Ψ2, G; G1–G3",3.2
+MIC_claims,MIC-M04,Path clock and limiting residual,model-specific written argument,Same model; fixed ν; X diverges in probability for convergence | S01/FTR06 G4–G6,3.3
+MIC_claims,MIC-M05,Sparse-mark bridge,model-specific written argument,Distinct assayable candidates; independent marks; finite mean | S01/UICM01; UICM02 §5; §4,4
+MIC_claims,MIC-M06,Permanent loss witness,model-specific written argument,Limited record and physically bounded samples | S01/IPDL01 Eight-history optimum; fallback,5
+MIC_claims,MIC-M07,Causal emulation,model-specific written argument,"Match joint state, interfaces, kernels and verifier | S01/IPDL02; PILOT01 IPDL02 Theorems 1–2",5
+MIC_claims,MIC-M08,Bayesian diagnostic value,model-specific written argument,"Specified prior, accuracy, fee and no expiry | S01/CEIU01 Finite-horizon recurrence",6.1
+MIC_claims,MIC-M09,Nonidentification and regret,model-specific written argument,Indistinguishable transcript laws; specified loss | S01/CEIL01 Theorems 1–2,6.2
+MIC_claims,MIC-M10,Countable tail and workload,model-specific written argument,"Singleton perfect probes, fee-free, no expiry, finite stopping | S01/CEIL01 Theorems 3–4",6.3
+MIC_claims,MIC-M11,Finite expiring decision,model-specific written argument,Exchangeable equal harm and common hazard/fees | S01/UICM01 Theorems 1–2,7.2
+MIC_claims,MIC-M12,Exact live-action frontier,model-specific written argument,"Singleton one-fault, common length-dependent survival, finite D and convexity for closed form | S01/UICM02 Theorems 1–2 and §4 corollary",7.3
+MIC_claims,MIC-M13,Countable total regret,written argument; attainment sketch only for M13,"Bounded positive net harms, nonnegative payoffs, common survival, no fees | S01/UICM02 Theorem 3",7.5
+MIC_claims,MIC-M14,Deadline-free bridge,model-specific written argument,"G=1, fees=0, safe regret and per-type caps | S01/PREP01 Integration audit: exact link",8
+MIC_claims,FTR:L-line,"K(s)~J s^(1/gamma); simplex, Chernoff and shifted-exponential bounds for T_n",WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 6.1",3.5
+MIC_claims,FTR:L1,Small-ball law -log P(S<=t)~(B/t)^(1/(gamma-1)); minima of m copies; exponential moments of minima,CLASSICAL (de Bruijn; Lifshits; Borovkov-Ruzankin) with self-contained proof,"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 6.1",3.5
+MIC_claims,FTR:L-fin,A<infinity and D<infinity a.s. for every schedule,WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 6.2",3.5
+MIC_claims,FTR:L-yule,Discoveries form a pure birth process with rates u_d in aggregate time; extension and passage times,WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 6.2",3.5
+MIC_claims,FTR:L-Hconc,sup_d |nu H_d - log d| has exponential tails,WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 6.2",3.5
+MIC_claims,FTR:L-def,Rank-indexed i.i.d. clock arrays give the model's law; admission level e_q=ceil(q/b)-1 deterministic,WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 6.3",3.5
+MIC_claims,FTR:T1a,"Upper tail and moment bound with coefficient U, all non-anticipating schedules",WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 7.1",3.5
+MIC_claims,FTR:T1b,Lower tail with coefficient L for fair schedules; exponent 1/gamma,WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 7.2",3.5
+MIC_claims,FTR:T3,Lower tail with coefficient L* for fair schedules,WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 7.3",3.5
+MIC_claims,FTR:R1,Synchronised local clocks up to the first failed round,WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 8.4",3.5
+MIC_claims,FTR:R2,Deterministic rank envelope for line ages,WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 8.5",3.5
+MIC_claims,FTR:R3,"Moderate excess: i.i.d. block variables, vanishing means, binomial control",WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 8.6",3.5
+MIC_claims,FTR:R4,No big lines before the first failed round below e^{zh},WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 8.7",3.5
+MIC_claims,FTR:R,Round-based schedules: P(|log D/k^(1/gamma)-U|>a)<=C exp(-c k^(1/gamma)),WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 8.8",3.5
+MIC_claims,FTR:E,Hypothesis E holds in round-start and moving-denominator formulations,WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 8.9",3.5
+MIC_claims,FTR:RC,"Quantiles, all fixed moments, E log D/h and clock coefficients tend to U under round robin",WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 9.1",3.5
+MIC_claims,FTR:Q,Sequential schedule: P(|log D/h - L*|>a)<=C e^{-ch},WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 9.2",3.5
+MIC_claims,FTR:W,"Typical coefficient: max U over non-anticipating, min L* over fair schedules",WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 9.3",3.5
+MIC_claims,FTR:M,"Exogenous mixture: typical L*, mean >= U-c; fixed-p two-point weak limit",WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 9.3",3.5
+MIC_claims,FTR:RES,Digamma identity; Var R; Var Rbar decomposition; exponential moments; log-Gamma limit; round-robin first-round law and S_nu,WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 10",3.5
+MIC_claims,FTR:STOP,Probability and expectation stopping certificates; share threshold is invalid,WRITTEN PROOF (AI-checked; human verification pending),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 11",3.5
+MIC_claims,FTR:H2,log D - K(nu k) tight under round robin,CONJECTURE (numerical support),"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 15",3.5
+MIC_claims,FTR:Qm,Sequential mean coefficient equals L*,CONJECTURE,"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 15",3.5
+MIC_claims,FTR:O-int,Intermediate deterministic coefficients,OPEN,"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 15",3.5
+MIC_claims,FTR:O-rate,Unequal-rate schedules,OPEN,"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 15",3.5
+MIC_claims,FTR:O-branch,Random branching,OPEN,"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 15",3.5
+MIC_claims,FTR:O-unif,Uniformity as gamma->1 or nu->infinity,OPEN,"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 15",3.5
+MIC_claims,FTR:O-fluct,Fluctuation law and unscaled mean/median ratio,OPEN,"fixed gamma>1, integer nu>=1; discrete-history scheduling; schedule as stated | S09/Section 15",3.5
+MIC_claims,UICM:T1,Late-link optimum s(q)=3/4+q/4,conditional written argument,"single precommitted assay, fair independent bits | S11/REPORT.md T1",9.1
+MIC_claims,UICM:T2,Rarity window for hit probability on FTR terminal counts,conditional written argument,"fair terminal counts, independent marks | S11/REPORT.md T2",9.2
+MIC_claims,UICM:T3,Bellman equation; continuation optimal everywhere iff H>=R,conditional written argument,bounded discounted finite MDP | S11/REPORT.md T3,10.1
+MIC_claims,UICM:T4,Renewal permanence iff m=F_K-F_R+(1-beta)S>0,conditional written argument,iid stationary unobserved seasons; fee once | S11/REPORT.md T4,10.2
+MIC_claims,UICM:T5,Two-world minimax regret and TV lower bound,conditional written argument,binary wrong-action losses and specified full policies | S11/REPORT.md T5,10.1
+MIC_claims,UICM:T6,Causal equivalence implies weak dominance; no identification,conditional written argument,joint emulation of contingent policies and total costs | S11/REPORT.md T6,10.1
+MIC_claims,UICM:T7,Repeated diagnostic premium and zero-probability permanence,conditional written argument,"fresh fair iid types, d>0, free reveal-or-blank, irreversible transfer | S11/REPORT.md T7",10.3
+MIC_claims,UICM:A1,Route comparison and exact harm budget,conditional written argument,finite attained routes and bounded two-sided payoffs | S11/REPORT.md A1,9.1
+MIC_claims,UICM:A2,Complete phase diagram for the worked verifier,conditional written argument,"worked known-g ex ante menus, common idle | S11/REPORT.md A2",9.1
+MIC_claims,UICM:A3,Prior-interval unanimity and sharp TV bound,conditional written argument,"two-world game, interval prior or TV bound | S11/REPORT.md A3",10.1
+MIC_claims,UICM:B1,Permanence from x iff H(x)=V(x) iff closed conserving set,conditional written argument,"finite states/menus, attained restricted optimum | S11/REPORT.md B1",10.1
+MIC_claims,UICM:B2,Every optimal policy permanent iff no reachable conserving tie state,conditional written argument,positive-probability reachability on conserving actions | S11/REPORT.md B2,10.1
+MIC_claims,UICM:C1,Laplace-transform characterization of hit probability,conditional written argument,"mark-blind finite slate, iid Bernoulli marks | S11/REPORT.md C1",9.2
+MIC_claims,UICM:C2,What the FTR window decides,conditional written argument,fair terminal slate and strict exponents | S11/REPORT.md C2,9.2
+MIC_claims,UICM:C3,Sharp bounds on g given mean and capacity,conditional written argument,integer finite capacity and specified mean | S11/REPORT.md C3,9.2
+MIC_claims,UICM:C4,Strict retention set as union of intersections,conditional written argument,finite affine route envelopes at known g | S11/REPORT.md C4,9.1
+MIC_claims,UICM:I1,Exact-threshold integration (U for round robin; capacity caps),corrected model-specific argument,"terminal Q=min(D,B), independent marks, zero cost; strict slack, branch-specific schedule | S12/05 I1",9.2
+MIC_claims,UICM:I2,Schedule-dependent optimized decisions,conditional written argument,"common fixed schedules, full terminal slate, outside use, iid seasons, S=0 | S12/05 I2",9.2
+MIC_claims,UICM:I4,Per-candidate screening cost: value (W-kappa/p)^+ g,conditional written argument,"iid Bernoulli p>0, constant hit payoff and test cost, stop after hit, no information other than tests | S12/05 I4",9.2
+MIC_claims,UICM:I5,Block/lineage-dependent marks,conditional written argument,"mark-blind represented independent blocks, perfectly shared within block | S12/05 I5",9.2
+MIC_claims,UICM:I6,Mean count diverges while hit probability vanishes,conditional written argument,"exogenous rare schedule, L*<a<U-c | S12/05 I6",9.2
+MIC_claims,UICM:N0,full causal replication excludes strict continuation value on the optimal reachable set,conditional written argument,T6 grant includes all contingent plans; B2 reachability | S12/06 N0,10.1
+MIC_claims,UICM:N1,Deterministic non-stationary permanence iff all discounted tails positive,conditional written argument,"bounded calendar flows, fee, irreversible transfer | S12/06 N1",10.2
+MIC_claims,UICM:N2,Robust permanence iff inf discounted tail-average >= h,conditional written argument,N1 with uniform per-period retained loss | S12/06 N2,10.2
+MIC_claims,UICM:N3,Persistent types: P(permanent)=pi above threshold pi*,conditional written argument,"persistent type, free independent revelation, unchanged blank posterior | S12/06 N3",10.3
+MIC_claims,UICM:N4,Reacquisition: recurrent coexistence,corrected model-specific argument,"fresh types, free random reacquisition; specified optimal blank tie-break | S12/06 N4",10.3
+MIC_claims,UICM:N5,Minimax regret does not identify permanence,conditional written argument,"two worlds, no informative tests, ex ante whole-policy regret | S12/06 N5",10.3
+MIC_claims,UICM:N6,strict iff actual m_k>0; separated limit signs suffice; zero limiting margin undecided,corrected model-specific argument,T4 with optimized actual seasonal envelopes and one transfer fee | S12/06 N6,10.2
+MIC_claims,UICM:S0,Mellin expansion through order 1/s,analytic derivation and three numerical controls,fixed gamma>1 | S12/05 lemma S0,9.2
+MIC_claims,UICM:I3,Budget is an upper bound on realized assays; prefix counts required,direct bound plus archived prefix data,one discovery at most per physical draw; distinct usable candidates | S12/05 I3 corrected,3.5; 9.2
+MIC_claims,UICM:N0prime,Complete contingent simulation excludes strict retention,direct corollary,matched joint payoff laws including verifier and no greater total discounted costs | S12/06 N0 corollary,10.1
+MIC_claims,UICM:N1a,Shrinking access and fixed positive active cost in zero-fee flow example defeat permanence,special case,"calendar-indexed deterministic bounded flows with eventual negative tail, zero fee | S12/06 N1a",10.2
+MIC_claims,UICM:N1b,Irreducible switching fee can cause strict retention despite inferior flow,direct specialization,stationary realized flow difference; fee once | S12/06 N1b,10.2
+MIC_claims,UICM:N2a,Strict but vanishing tail averages need not be robust to positive constant harm,direct corollary,N1 tails; N2 weak robustness definition | S12/06 N2a,10.2
+BM1_results,BM-L3.0,"If (D_n) have CDS-R marginal laws (any joint law), P(sup_{n>=M}|log(1+D_n)/n^alpha - U|>eps) <= tau_eps(M) -> 0; only marginals used",PROVED-COND,"CDS R | fixed gamma>1, integer nu>=1, round-based schedule sequence",Report 3 (Lemma 3.0)
+BM1_results,BM-T01,"n_j/j->c_P>0, m_j/j->c_E>0: P(|(log D^P_{n_j}-log D^E_{m_j})/j^alpha - U(c_P^alpha-c_E^alpha)|>eps) <= C e^{-c j^alpha}; in probability and a.s. under any coupling; ratio >= exp(U(c_P^alpha-c_E^alpha) j^alpha/2) w.h.p. if c_P>c_E",PROVED-COND,CDS R | fresh CDS runs in both branches; round-based; log counts only,Report 3
+BM1_results,BM-T02,"m_j/j->0 (incl. bounded, zero with D_0=0): (Y^P_{n_j}-Y^E_{m_j})/j^alpha -> U c_P^alpha in probability",PROVED-COND,CDS R; CDS L-fin | log(1+D) convention,Report 3
+BM1_results,BM-T03,[log E(D^P_{n_j})^r - log E(D^E_{m_j})^r]/(r j^alpha) -> U(c_P^alpha-c_E^alpha); ratio of means not determined beyond exp(o(j^alpha)),PROVED-COND,CDS RC | fixed r>0,Report 3
+BM1_results,BM-T04,"families (D^(j)_n) with CDS marginals, any N-valued K_j with K_j/s_j -> C in probability (C>=0 random), any dependence: log(1+D^(j)_{K_j})/s_j^alpha -> U C^alpha in probability",PROVED-COND,CDS R; CDS L-fin | family representation (epoch assumption E1) required; no independence or conditional bound required,Report 3
+BM1_results,BM-T05,(a) joint size convergence gives difference limit U(C_P^alpha-C_E^alpha) and P(C_P>C_E)<=liminf P(Y^P>Y^E)<=limsup<=P(C_P>=C_E); (b) marginals do not determine P(C_P>C_E); coupling with C_P>=C_E exists iff stochastic dominance (Strassen),PROVED,BM-T04; Strassen 1965 | common probability space required for (a),Report 3
+BM1_results,BM-T06,"(a) under E1 any outcome-dependent K_j leaves the first-order limit unchanged; (b) the conditional bound P(dev|K=n)<=f(n)->0 fails (P(B_j|K_j=j)=1, P(B_j)>0 since P(D_j=1)>0); (c) in-run size feedback breaks E1",PROVED-COND (a); WITNESS (b),BM-T04; CDS model law | (b) holds for every j>=1 and eps<U,Report 3
+BM1_results,BM-T07,"K_j in {j,2j} w.p. (1-p_j,p_j), p_j=e^{-c j^alpha}, 0<c<U(2^alpha-1): typical coefficient U, E K_j/j->1, but log E D_{K_j}/j^alpha -> U 2^alpha - c > U",PROVED-COND,CDS RC | K independent of clocks,Report 3
+BM1_results,BM-T08,"N independent GW lineages (mean r>1, E xi log xi<infinity), lineage N removed: [log(1+D^P_g)-log(1+D^E_g)]/r^{g alpha} -> U(C_P^alpha-C_E^alpha), >0 exactly on survival of lineage N (prob 1-q), 0 on its extinction",PROVED-COND,CDS R; CDS L-fin; Kesten-Stigum 1966; BM-T04; BM-T05 | hypothetical toy; no cap; epoch assumption E1 per generation; natural coupling of other lineages,Report 3
+BM1_results,BM-T09,"D_n=ceil(exp(U n^alpha+(-1)^n n^beta)), 0<beta<alpha, satisfies all conclusions of R, RC, T1, T2 and has alternating increments of size >= n^beta",PROVED,none (class-level) | class R+ of law sequences,Report 4
+BM1_results,BM-T10,P(D_n>D_{n-m_n})->1 for every R-class family and every coupling iff liminf m_n/n>0; countermodel otherwise,PROVED,CDS R (application); T1a or MIC-M02 for the rate | class-level statement; application conditional on R,Report 4
+BM1_results,BM-T11,certified iff Delta_n=K(nu n)-K(nu(n-m_n)) -> infinity iff m_n n^{alpha-1} -> infinity; U alpha m n^{alpha-1}(1+o(1)) <= Delta_n <= 2^{1-alpha} U alpha m n^{alpha-1}(1+o(1)) for m<=n/2; single-explorer removal never certified,PROVED (class-level); application CONDITIONAL on an unproved conjecture,"CDS Lemma 1(1); CDS Conjecture 1 (H2, unproved) for application | class-level; application conditional on H2",Report 4
+BM1_results,BM-T12,"under Rubin rank-indexed construction, round robin: on the event that explorer j makes no discovery from round r_0 on, deleting j from round r_0 leaves the discovery sequence and D unchanged",PROVED,CDS Lemma 6 (L-def) | natural rank coupling,Report 4
+BM1_results,BM-T13,E Z_g=r^g; cumulative and discounted sums; infinite-horizon finite iff delta r<1; E I_g=a_g r^g under E[I_g|Z_g]=a_g Z_g; extinction q smallest fixed point,TEXTBOOK,none | tree (no overlap),Report 5
+BM1_results,BM-T14,binding cap N_g=Nbar in both branches and identity-independent participation give equal laws of investigator counts and of every count-based functional target,PROVED,none | any cap rule binding in both branches,Report 5
+BM1_results,BM-T15,path counts from a founder grow (1..3946 over 12 generations in D02) while distinct descendants stay <= 8; classical biparental ancestry results,WITNESS,Chang 1999 (context) | biparental pedigree,Report 5
+BM1_results,BM-T16,fresh entrants discover on their first draw w.p. u_d/g_d >= nu/b; E[#discoveries] >= (nu/b) E[#entrants]; infinitely many entrants give D=infinity a.s.,PROVED,CDS identity u_d/g_d=nu/b+1/(b(1+d)); Levy conditional Borel-Cantelli | CDS extension with entry,Report 5
+BM1_results,BM-T17,causal effects defined only through laws/expectations of common functionals; identity-indexed cross-world statements need an unidentified coupling,PROVED,BM-T05; Tian-Pearl 2000; Parfit 1984 | all models here,Report 5
+BM1_results,BM-T18,"E Var(V|X)=0 iff V is X-measurable a.s.; MSE(X)-MSE(X,Y)=E[(E[V|X,Y]-E[V|X])^2], strict iff the means differ with positive probability",TEXTBOOK,none | V in L^2,Report 6
+BM1_results,BM-T19,equal conditional means with different conditional laws: zero MSE gain but VOI 9/20 under capped utility,WITNESS,none | synthetic,Report 6
+BM1_results,BM-T20,"VOI>=0; VOI=0 iff some (equivalently every) X-optimal selection is (X,Y)-optimal a.s.; net VOI with cost/delay can be negative",TEXTBOOK,Blackwell 1953; Howard 1966; De Lara-Gossner 2020 (context) | finite action set; integrable utility,Report 6
+BM1_results,BM-T21,"affine utilities: 0<=VOI<=(beta_max-beta_min)/2 E|M2-M1| <= (beta_max-beta_min)/2 sqrt(Delta MSE), tight; two actions: VOI>0 iff straddle with positive probability",PROVED,"De Lara-Gossner 2020 (related bound, unspecified constants) | affine utilities, finite actions, V in L^1",Report 6
+BM1_results,BM-T22,variance without decision value (both directions); exchangeable cell tail not individual; negative net VOI under cost or delay,WITNESS,none | synthetic,Report 6
+BM1_results,BM-T23,V=f(Xi) with Xi independent of X: law(V|X)=law(V),PROVED,none | synthetic; no real-trait model,Report 6
+BM1_results,BM-T24,"max p_i <= P(union) <= min(1, sum p_i), attained; independence and perfect dependence; proxy selection changes per-assay probability (4/13, 1/37)",TEXTBOOK,Boole/Frechet (classical) | any dependence,Report 7
+BM1_results,BM-T25,"complete graph removes C(k,2)-C(k-m,2) edges; star witness: k-1 edges and zero unique coverage vs 1 edge and unit loss",PROVED,none | finite graphs,Report 7
+BM1_results,BM-T26,coverage submodular; group loss >= sum of individual marginal losses; sum marginal <= total <= sum standalone; Shapley = equal split per target,PROVED,Nemhauser-Wolsey-Fisher 1978; Shapley 1953 | finite measure on targets,Report 7
+BM1_results,BM-T27,E distinct targets = T(1-(1-1/T)^D) <= T; cap B makes counts beyond B worthless (1000 vs 100 under cap 10 identical),PROVED,classical occupancy | uniform independent targets,Report 7
+BM1_results,BM-T28,shared-mark incumbents 1/10 < two independent replacements 19/100; independent incumbents 271/1000 > replicas 1/10,WITNESS,none | p=1/10,Report 7
+BM1_results,BM-T29,"g_b -> P(min(U C_b^alpha, beta) > a) if no atom; g_P-g_E -> pivotal probability P(Lambda_E<=a<Lambda_P); GW geometric closed form (1-q)e^{-lambda theta} sum_s Bin(N-1,s)(1-q)^s q^{N-1-s}(lambda theta)^s/s!",PROVED-COND,CDS R; BM-T04/T05/T08; MIC I1 (structure); Kesten-Stigum | independent marks p=e^{-a s^alpha}; assay capacity exponent beta; E1,Report 7
+BM1_results,BM-T30,V_P>V_E iff V_P-V_E>0,TEXTBOOK,none | any,Report 8
+BM1_results,BM-T31,(a) emulation/law inclusion at matched or lower cost gives V_E>=V_P; (b) single-statistic equality insufficient; (c) option-set inclusion gives weak dominance only under matched conditions,TEXTBOOK,MIC-M07; UICM T6/N0/N0'; MIC-M05 | matched comparators,Report 8
+BM1_results,BM-T32,"V*=max(G0,W); keep strictly optimal iff W>G0; W-G0=static+QOV, QOV>0 iff straddle; free delay weak dominance with exact strictness; delay-cost, substitution, reversibility and mitigation cases",PROVED,Arrow-Fisher 1974; Conrad 1980; Hanemann 1989; Traeger 2014 (context) | finite types; one decision epoch plus one learning epoch,Report 8
+BM1_results,BM-T33,w pi(1-s_{E*})-c_L <= I <= w pi(1-s_{P*})-c_L; design with s=1 gives I=-c_L,PROVED,none | one target credited once; independent channels; common design menu,Report 8
+BM1_results,BM-T34,"Model Omega with types {lineage survives, extinct}, V from BM-T29 asymptotics; exact keep criterion W>G0 and QOV condition",PROVED-COND,BM-T29; BM-T32 | asymptotic regime; all BM-T29 premises,Report 8
+BM1_results,BM-T35,external preferred iff q theta^tau eta Y - kappa_A >= x_L - F; transit bound; abundance without access or timeliness fails,PROVED,"none | risk neutral, linear",Report 9
+BM1_results,BM-T36,"destruction avoided iff F > Delta_L(A)=E[u(x_L+x_A)-u(x_A)]; linear u: external supply irrelevant; concave: substitution; saturating with sufficient supply: avoid iff F>0, indifferent iff F=0",PROVED,none | non-exclusive routes,Report 9
+BM1_results,BM-T37,maximisers where b_n>=c_n>=b_{n+1}; log(1+n)-cn has n*=floor(1/(e^c-1)); none at zero cost with diminishing returns; indifference at exact saturation,TEXTBOOK,none | integer production,Report 9
+BM1_results,BM-T38,final self-conversion optimal (7>3); immediate when conversion value decays,WITNESS,charter counterexample | H=3 toy,Report 9
+BM1_results,BM-T39,redundancy cannot beat a common shock floor (1/20); restraint not an equilibrium (prisoner's dilemma) or not unique (stag hunt),WITNESS,Jervis 1978 (context) | static games,Report 9
+BM1_results,BM-N01,"under the natural rank coupling, removing one explorer from two or three raises the terminal count with small positive probability (99% lower bounds up to 0.0018) although it lowers it in about 98-99% of samples; position in the round order matters",NUMERICAL,"CDS Prop. 9 (certificate); CDS Lemma 6 | gamma=nu=2, round robin, k+1 in {2,3}",Report 4.1
+BM2_results,BM2-L01,Short reinforced residual has positive small-ball probability,analytic proof within stated model,independent exponential coordinates; gamma>1,Manuscript §2
+BM2_results,BM2-T01,Arbitrarily large deletion gain at full count three,analytic proof within stated model,"L01; nu=2; fixed A,B; rank coupling",Manuscript §2
+BM2_results,BM2-T02,Both unbounded signs and a tie at every finite adjacent size,analytic proof within stated model,T01; silent spectator event; delete last,Manuscript §2
+BM2_results,BM2-T03,Exact bottom atom and strictly increasing P(D>=2),analytic proof within stated model,fresh fixed round robin; nu>=1; gamma>1,Manuscript §3
+BM2_results,BM2-T04,Positive proportional-block mean log increments and coarse concentration,analytic proof within stated model,"CDS R,RC; fixed round robin",Manuscript §3
+BM2_results,BM2-T05,Arbitrarily signed CDS pair interaction; higher-order extension,analytic proof within stated model,T01; shared ranks; separate network semantics explicitly specified,Manuscript §3
+BM2_results,BM2-T06,Observable-kernel equivalence and exact internal CDS coefficient,analytic proof within stated model,reachable histories; matched action interface; R only for coefficient,Manuscript §5
+BM2_results,BM2-T07,Adaptive guess optimum and sharp fixed-message replacement cost,analytic proof within stated model,finite target; uniform case; fixed alphabet; no side information,Manuscript §5
+BM2_results,BM2-T08,Sharp expected parity query price,analytic proof within stated model,iid fair input; classical individual queries; expected error,Manuscript §5
+BM2_results,BM2-T09,Posterior option criterion and sharp selector gain,analytic proof within stated model,finite or attained menus; integrable reward; feasible diagnostics,Manuscript §6
+BM2_results,BM2-T10,Hybrid threshold and architecture reversal,analytic proof within stated model,"independent fair bits; specified sensors, two slots; common score",Manuscript §6
+BM2_results,BM2-T11,Incremental utility versus foreclosed option,analytic proof within stated model,exclusive conversion; incremental gains measured on common baseline,Manuscript §6
+BM2_results,BM2-T13,All allowed branching factors for the signed support theorem,analytic proof within stated model,L01; T01/T02; b>=2; same fixed order,Manuscript §2
+BM2_results,BM2-T12,"Optimized finite-menu rarity, causal access and continuation value",analytic proof within stated model,T04 of v0.1; T29; conditional iid marks; no boundary atom; bounded reward,Manuscript §7
+BM2_results,BM-L3.0,Summability lemma,see mandatory v0.2 disposition,CDS R,Report 3 (Lemma 3.0) (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T01,Deterministic two-branch transfer with exponential rate,see mandatory v0.2 disposition,CDS R,Report 3 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T02,Vanishing second scale,see mandatory v0.2 disposition,CDS R; CDS L-fin,Report 3 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T03,Log-moment transfer,see mandatory v0.2 disposition,CDS RC,Report 3 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T04,Random-size transfer with arbitrary dependence,see mandatory v0.2 disposition,CDS R; CDS L-fin,Report 3 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T05,Coupled branches and coupling dependence,see mandatory v0.2 disposition,BM-T04; Strassen 1965,Report 3 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T06,Outcome-selected population sizes,see mandatory v0.2 disposition,BM-T04; CDS model law,Report 3 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T07,Plugging E[K] into the scaling law fails,see mandatory v0.2 disposition,CDS RC,Report 3 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T08,Galton-Watson founder elimination,see mandatory v0.2 disposition,CDS R; CDS L-fin; Kesten-Stigum 1966; BM-T04; BM-T05,Report 3 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T09,First-order laws do not control increments,see mandatory v0.2 disposition,none (class-level),Report 4 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T10,Sharp certifiable removal size under R,see mandatory v0.2 disposition,CDS R (application); T1a or MIC-M02 for the rate,Report 4 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T11,Sharp removal boundary under the H2 tightness class,see mandatory v0.2 disposition,"CDS Lemma 1(1); CDS Conjecture 1 (H2, unproved) for application",Report 4 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T12,Removal of an absorbed investigator is pathwise neutral,see mandatory v0.2 disposition,CDS Lemma 6 (L-def),Report 4 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T13,Galton-Watson expectations,see mandatory v0.2 disposition,none,Report 5 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T14,Capped population: identity change without count change,see mandatory v0.2 disposition,none,Report 5 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T15,Descendant paths over-count persons,see mandatory v0.2 disposition,Chang 1999 (context),Report 5 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T16,Perpetual entry removes terminal saturation,see mandatory v0.2 disposition,CDS identity u_d/g_d=nu/b+1/(b(1+d)); Levy conditional Borel-Cantelli,Report 5 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T17,Common functional targets; non-identified individual counterfactuals,see mandatory v0.2 disposition,BM-T05; Tian-Pearl 2000; Parfit 1984,Report 5 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T18,Conditional variance and mean-square prediction,see mandatory v0.2 disposition,none,Report 6 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T19,Mean sufficiency weaker than law sufficiency,see mandatory v0.2 disposition,none,Report 6 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T20,Decision sufficiency: exact N&S,see mandatory v0.2 disposition,Blackwell 1953; Howard 1966; De Lara-Gossner 2020 (context),Report 6 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T21,Unpredictability bounds decision value; straddle criterion,see mandatory v0.2 disposition,"De Lara-Gossner 2020 (related bound, unspecified constants)",Report 6 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T22,"Witnesses for AC12, AC13, AC14",see mandatory v0.2 disposition,none,Report 6 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T23,Independence gives zero predictive and decision value,see mandatory v0.2 disposition,none,Report 6 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T24,Union bounds for marks,see mandatory v0.2 disposition,Boole/Frechet (classical),Report 7 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T25,Edge counts are not value,see mandatory v0.2 disposition,none,Report 7 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T26,Coverage ledger non-additivity,see mandatory v0.2 disposition,Nemhauser-Wolsey-Fisher 1978; Shapley 1953,Report 7 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T27,Duplicates and assay caps,see mandatory v0.2 disposition,classical occupancy,Report 7 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T28,Optimized replacement reversal by diversity,see mandatory v0.2 disposition,none,Report 7 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T29,Population rarity window and pivotal probability,see mandatory v0.2 disposition,CDS R; BM-T04/T05/T08; MIC I1 (structure); Kesten-Stigum,Report 7 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T30,Optimized-difference tautology,see mandatory v0.2 disposition,none,Report 8 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T31,Comparator principles,see mandatory v0.2 disposition,MIC-M07; UICM T6/N0/N0'; MIC-M05,Report 8 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T32,"Model Omega: exact optimum, QOV, equality and reversal",see mandatory v0.2 disposition,Arrow-Fisher 1974; Conrad 1980; Hanemann 1989; Traeger 2014 (context),Report 8 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T33,Incremental value over optimized replacement is a union term,see mandatory v0.2 disposition,none,Report 8 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T34,Integrated toy from lineage to decision,see mandatory v0.2 disposition,BM-T29; BM-T32,Report 8 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T35,"Exclusive routes with access, transit, conversion",see mandatory v0.2 disposition,none,Report 9 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T36,Resource complementarity requires diminishing value,see mandatory v0.2 disposition,none,Report 9 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T37,Finite optima and their failure,see mandatory v0.2 disposition,none,Report 9 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T38,Terminal-count maximiser self-sacrifice,see mandatory v0.2 disposition,charter counterexample,Report 9 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-T39,Common-mode floor and restraint equilibria,see mandatory v0.2 disposition,Jervis 1978 (context),Report 9 (v0.1); Correction_and_change_record.csv
+BM2_results,BM-N01,Natural-coupling pilot: removal can increase the terminal count,see mandatory v0.2 disposition,CDS Prop. 9 (certificate); CDS Lemma 6,Report 4.1 (v0.1); Correction_and_change_record.csv
+BM3_results,BM3-A1,Signed unbounded support and ties,reconstructed analytical proof,BM2-T01/T02/T13 and CDS rank clocks,A
+BM3_results,BM3-A2,Explicit exponential lower bound on a reversal of size m,analytical proof,A1 and fresh-block Yule race,A
+BM3_results,BM3-A3,Exponential upper tail of D and exponential log-order of signed reversal,analytical proof conditional on model clock construction,CDS discovery clock and stopped residual minima plus A2,A
+BM3_results,BM3-A4,Positive limiting terminal expected marginal as gamma increases,analytical proof,A3 and fresh first-round law,A
+BM3_results,BM3-A5,Explicit sufficient exponents for positive terminal mean increments,analytical certificate,A3-A4 plus rational inequalities,A
+BM3_results,BM3-B1,Dual certificate for absence of cheaper functional replacement,classical result applied,finite policy trees and LP duality,B
+BM3_results,BM3-B2,Late-query minimax one-bit success 3/4,finite proof and exhaustive control,uniform-average bound and symmetric encoder,B
+BM3_results,BM3-B3,Sharp cost frontier for simultaneous discovery and causal service,conditional theorem with exact primal and dual certificates,B1/B2 plus priced physical routes; CDS theorem for optional limiting realization,B
+BM3_results,BM3-B4,Open-sensor amortization and option reversals,conditional corollaries and counterexamples,B1-B3 and conditional optimization,B
+BM4_results,BM4-T01,Growing-budget prefix law and concentration §1,candidate model-specific theorem; priority unverified,F1 and stopped bounded differences,Growing-budget prefix law and concentration §1
+BM4_results,BM4-T02,Finite assay and interruption gate §1,probability corollary,T01 and independent marks,Finite assay and interruption gate §1
+BM4_results,BM4-C01,Terminal versus finite service thresholds §1,asymptotic corollary,F1 T02 and rare independent marks,Terminal versus finite service thresholds §1
+BM4_results,BM4-T03,Indispensable kits and protected residual schedule §2,elementary pathwise sufficient theorem,feasible urgent shadow and invariant resources,Indispensable kits and protected residual schedule §2
+BM4_results,BM4-T04,Discrete reserve optimum §2,standard marginal analysis,interchangeable slots and known demand,Discrete reserve optimum §2
+BM4_results,BM4-T05,Strict positive value of report §3,classical value of information,Bayes binary symmetric payoff and conditional Jensen,Strict positive value of report §3
+BM4_results,BM4-T06,Signed recovery losses and coalition interaction §3,exact example and classical parity,shared coupled shock and independent recovery duration,Signed recovery losses and coalition interaction §3
+BM4_results,BM4-T07,Parallel recovery contribution §3,classical reliability,union event and single actuator reward,Parallel recovery contribution §3
+BM4_results,BM4-T08,Policy inclusion and harmful exercised control §4,classical optimization applied,attainable actions and strictly concave conflict model,Policy inclusion and harmful exercised control §4
+BM4_results,BM4-C02,Approval drift and report choice §4,elementary queue and cost accounting,slot conservation and timely detection,Approval drift and report choice §4
+BM4_results,BM4-C03,Verified hit optimum §4,specific model synthesis,T02 plus time split and conditional gate,Verified hit optimum §4
+BM4_results,BM4-T09,Fresh stream replacement cost §5,exact direct-sum specialization,finite certificate and identical fresh tasks,Fresh stream replacement cost §5
+BM4_results,BM4-T10,Forecast-weighted replacement frontier §5,sharp conditional LP synthesis,F3 F4 T02 finite symmetric menu,Forecast-weighted replacement frontier §5
+BM4_results,BM4-T11,Rank-coupled operational gains and coalition separation §6,model-specific cross-manuscript theorem,F1 F2 T01 and independent parity ports,Rank-coupled operational gains and coalition separation §6
+BM4_results,BM4-T12,Timely parity and substitute frontier §6,classical information applied to stochastic discovery supply,T05 independent errors and complete priced menu,Timely parity and substitute frontier §6
+BM4_results,BM4-T13,Backlog-contingent coalition price and tail transfer §6,model-specific option and scaling corollary,F2 T01 T11 T12 and visible banked backlog,Backlog-contingent coalition price and tail transfer §6
+Interference,I1,Timely testing premium and row-space recovery,proved in stipulated model,fair binary target; full feasible transcript,I1
+Interference,I2,Synchronized resets and r^-alpha readiness,proved in stipulated model,independent epoch resets and geometric recovery; all shares essential,I2
+Interference,I3,Repair order and outside option,proved in stipulated model,single crew; memoryless attempts; common time-invariant substitute,I3
+Interference,I4,Selective intervention and compulsory control,proved in stipulated model,known redesign menu; correctly priced continuation values,I4
+Interference,I5,Additional discoveries with operational loss,proved in stipulated model,b=3; fixed k>=10; strong reinforcement; specified severed route,I5
+Interference,I6,Indistinguishable coalition regret,proved in stipulated model,proper-subgroup laws; two worlds; randomized action,I6
+Interference,I7,Endpoint optimum for recurring mandatory controls,proved in stipulated model,state-blind iid reset rates and linear side benefits,I7
+Expanded,EU-1,Log-time crossover and non-identification of critical density,proved conditional on stated model and referenced inputs,CDS §8 Step A and Theorem 3; BM4-T01; fixed gamma/nu; round-based schedule,Appendix A
+Expanded,EU-2,Adaptive permit-replenishment frontier,proved conditional on stated model and referenced inputs,uniform subcritical prefix law; initial aT; bounded known finite route menu; causal feedback in served draws,Appendix A
+Expanded,EU-3,Question recognition and conditional solver interaction,proved conditional on stated model and referenced inputs,uniform hidden task; symmetric report; one timely solution,Appendix A
+Expanded,O1,What happens at exactly exp(U k^(1/gamma)) draws?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O2,What is the critical window width and limiting profile?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O3,Are expected terminal increments positive at fixed gamma for every k?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O4,Do both coupled directions have matching exponential order and sharp rate constants?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O5,How do arbitrary removal positions and slower information sharing change the results?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O6,Does the fluid frontier extend to feedback changing the internal urn law?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O7,What is the small-initial-reserve law near a critical replenishment drift?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O8,What is the replacement frontier with persistent learning and transferable capital?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O9,Can real whole-team capability be inferred from nondestructive feasible tests?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O10,Do questions derived from lived experience improve verified results at matched cost?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O11,Does independent criticism improve error correction net of false alarms?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O12,Does versioned negative evidence improve future adaptation?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O13,Do second-order CDS or sequential-mean coefficients exist as conjectured?,unresolved or unexecuted,see question scope,Open_questions.csv
+Expanded,O14,How would actual ASI objectives rights institutions and technologies affect choices?,unresolved or unexecuted,see question scope,Open_questions.csv
+GL v0.1,GL-1,Directed attainable-law distance equals greatest optimized bounded test advantage,Proved for nonempty compact convex finite-interface policy sets,BM3-B1 and FTR v0.2 T2-prime plus finite convex minimax,Manuscript section 1
+GL v0.1,GL-1b,Optimized late-question error equals half the worst omission probability,Proved for independent fair coordinates and route-only access,DHCH and BM3-B2 plus fractional covering,Manuscript section 1
+GL v0.1,GL-2,Compute order does not order replacement fidelity or value,Universal claim refuted,FTR and IPDL plus sensor and constant-output countermodels,Manuscript section 2
+GL v0.1,GL-3,Testing and information limits bound fidelity and irreversible regret,Sharp examples with explicit observables and menus,CEIL theorem 2 and IEOV plus data processing and Fano,Manuscript section 2
+GL v0.1,GL-4a,Readiness power law has a nonconstant logarithmic lattice multiplier,Fixed independent repair and common reset probabilities,I2 plus geometric maxima and Fourier periodization,Manuscript section 3
+GL v0.1,GL-4b,Ready epoch counts have a compound Poisson critical limit,Candidate opportunity clock and rare readiness,I2 plus iid regenerative cycle argument,Manuscript section 3
+GL v0.1,GL-4c,Finite discovery supply and link recovery jointly determine critical exponents,Proved with subcritical draws or strict log-scale separation,EU-1 and CDS stopped heavy-draw lemma plus GL-4a and GL-4b,Manuscript section 3
+GL v0.1,GL-5,Clustered first-hit probability prices a hidden irreversible coalition choice,Binary final classes and one batch payoff,I1 and I6 plus GL-3 and GL-4,Manuscript section 4
+GL v0.1,GL-6,Positive survival of fixed initial reserve iff mpu exceeds one,Fresh-owner stream only,Fresh-owner transition from FTR and EU-2 small-reserve question,Manuscript section 5
+GL v0.1,GL-7,Independent marking preserves signed tail order and terminal scale alongside coalition nonidentification,Conditional thinning construction with physically distinct roles,BM3-A1 to A4 and CDS R plus BM4-T11 to T13,Manuscript section 6
+GL v0.2,V2-1,Restriction error bounded by directed coverage loss,sharp finite comparison,4,Manuscript.md
+GL v0.2,V2-2,Self-confirming restriction can trigger stable loss,constructive separation,5,Manuscript.md
+GL v0.2,V2-3,Batching savings bounded by component overlaps,sharp dedicated-type model,6,Manuscript.md
+GL v0.2,V2-4,Lifecycle incremental threshold,standard conditional identity,7,Manuscript.md
+GL v0.2,V2-5,Twice uniform calibration error bounds proxy regret,sharp,8,Manuscript.md
+GL v0.2,V2-6,Common feasible policy on observational class and quantifier separation,exact finite criterion,9,Manuscript.md
+GL v0.2,V2-7,Repeated erasure test budget,sharp on independent reveal model,9,Manuscript.md
+GL v0.2,V2-8,Combined exogenous reset threshold,conditional phase boundary,11,Manuscript.md
+GL v0.2,V2-9,Destructive diagnosis stopping and repetition,exact finite criterion,12,Manuscript.md
+GL v0.2,V2-10,Self-enforcement and participation with separate disagreement and relationship states,exact for stationary specified profile,19,Manuscript.md
+GL v0.2,V2-11,First-hit readiness threshold for honest cooperation,conditional link to GL-4,19,Manuscript.md
+GL v0.2,V2-12,Four-vertex reduction for minimax destructive diagnosis,exact homogeneous-probe frontier,12,Manuscript.md
+GL v0.3,H1,Redundant reports leave posterior unchanged,proved under specified finite or asymptotic model,HOAI-II; conditional Markov kernel,4
+GL v0.3,H2,Sharp override threshold and boundary width,proved under specified finite or asymptotic model,One repeated lineage and independent binomial voters,4
+GL v0.3,D1,Exact minimax and TV equality interval,proved under specified finite or asymptotic model,CEIL; I6; GL-3; V2-12; binary experiments,6
+GL v0.3,D2,Adaptive diagnostic budget and finite risk hull,proved under specified finite or asymptotic model,chain rule; Pinsker; V2-6/7/9/12,6
+GL v0.3,I1,Conditional evidence bound on bounded decision gain,proved under specified finite or asymptotic model,Pinsker; posterior optimization; GL-1b,7
+GL v0.3,Q1,Solver multiplier and zero premium criterion,proved under specified finite or asymptotic model,EU-3 and IQOH; finite portfolio,11
+GL v0.3,F1,Replacement across feasible future tests,proved under specified finite or asymptotic model,GL-1; V2-6; FTR closed-loop caveat,12
+GL v0.3,F2,Evidence-processing contraction,proved under specified finite or asymptotic model,comparison of experiments,13
+GL v0.3,T1,Cold-start count and first-hit identities,proved under specified finite or asymptotic model,marked two-state chain,Appendix A
+GL v0.3,T2,Endogenous exponent and count/hit separation,proved under specified finite or asymptotic model,T1; CDS R and EU-1 for transfer,Appendix A
+GL v0.3,T3,Critical occupation law and distinct zero masses,proved under specified finite or asymptotic model,geometric sojourns and martingale; T1,Appendix A
+GL v0.3,T4,Joint investment threshold and equilibrium multiplicity,proved under specified finite or asymptotic model,T1 and V2-10 continuation values,Appendix A
+Open inquiry,OI-1,Grounded support and cuts,conditional analytical result,Open inquiry §2,Technical appendix
+Open inquiry,OI-2,Extinction and offspring,conditional analytical result,Open inquiry §2,Technical appendix
+Open inquiry,OI-3,Indistinguishable future cues,conditional analytical result,Open inquiry §3,Technical appendix
+Open inquiry,OI-4,Reconstruction of projected contracts,conditional analytical result,Open inquiry §4,Technical appendix
+Open inquiry,OI-5,Occupancy and marked CDS,conditional analytical result,Open inquiry §5,Technical appendix
+Open inquiry,OI-6,Rare-activation diversity law,conditional analytical result,Open inquiry §5,Technical appendix
+General Theory 1.0,GT-0,Attainable vectors and downward closure,conditional analytical result,Manuscript §1,Technical appendix
+General Theory 1.0,GT-1,Independent-mark contract order,conditional analytical result,Clustered inquiry §GT-1,Technical appendix
+General Theory 1.0,GT-2,Clustered critical coverage and many-cycle diversity,conditional analytical result,Clustered inquiry §GT-2,Technical appendix
+General Theory 1.0,GT-3,Regular variation under rare activation,conditional analytical result,Clustered inquiry §GT-3,Technical appendix
+Claude v0.1 reviewed v1.1,CL-1,Intermediate CDS coefficients via hybrid schedule,H-1 proved in probability,CDS standing assumptions; N_k=ceil(k^(2/(g-1))); typical coefficient only,proofs/Hybrid.md
+Claude v0.1 reviewed v1.1,CL-2,Schedule-sensitivity ratio L*/U = x^x,PROVED,CDS constants,proofs/Claude_review.md
+Claude v0.1 reviewed v1.1,CL-3,Sharp burst reach under arbitrary within-burst mark dependence,PROVED,conditional per-report marginal given J,proofs/Claude_review.md
+Claude v0.1 reviewed v1.1,CL-3a,GT-2 critical interval,PROVED,GT-2 hypotheses with independent bursts,proofs/Claude_review.md
+Claude v0.1 reviewed v1.1,CL-4,Count-level reach envelope and convex-order monotonicity,PROVED,per-report conditional marginal given N,proofs/Claude_review.md
+Claude v0.1 reviewed v1.1,CL-5,Audit-order identification and parity gap,proved for j>=2 at next-to-full order,exchangeable reduction by symmetrization; fixed burst size,proofs/Claude_review.md
+Claude v0.1 reviewed v1.1,CL-6,Supercritical robustness of distinct-topic exponent,proved with independent cycles and deterministic-cycle sandwich,GT-2 many-cluster regime; independent bursts; q_i=C i^-a,proofs/Claude_review.md
+Claude v0.1 reviewed v1.1,CL-7,Exact composite minimax regret,PROVED,finite observation space; randomized decisions; irreversible two-action menu,proofs/Claude_review.md
+Claude v0.1 reviewed v1.1,CL-8,Question-source premium versus compute,qualified joint garbling,finite Theta and actions; bounded rewards; s_c -> s_inf uniformly in (c),proofs/Claude_review.md
+Claude v0.1 reviewed v1.1,CL-9,High-precision OI-6/GT-3 example,formal interval certificate,T1 cold-start kernel; independent marks q_i=i^-2/2,proofs/Claude_review.md
+Claude v0.1 reviewed v1.1,REP-1,CDS U via Poisson-explosion heuristic,heuristic,-,source/Claude return: ledger
+Claude v0.1 reviewed v1.1,REP-2,CDS sequential L* and envelope U,heuristic,-,source/Claude return: ledger
+Claude v0.1 reviewed v1.1,REP-3,GT-2 critical transform,PROVED (own derivation),GT-2,source/Claude return: ledger
+Claude v0.1 reviewed v1.1,REP-4,T4 fee threshold,PROVED (own derivation),T4 primitives,source/Claude return: ledger
+Claude v0.1 reviewed v1.1,REP-5,I6 corrected values,PROVED,I6 trace,source/Claude return: ledger
+Claude v0.1 reviewed v1.1,REP-6,GT-2 numbers and priced regret,NUM,-,source/Claude return: ledger
+Claude v0.1 reviewed v1.1,REP-7,OI-6 count and hit numbers,NUM,-,source/Claude return: ledger
+Claude v0.1 reviewed v1.1,REP-8,Edition numerical modules,NUM,-,source/Claude return: ledger
+FK v0.2 or GTIC v1.1,FK-1,Optimal group detection by deadline,proved under stated assumptions,null-path invitation plans,specialists/Frontline.md
+FK v0.2 or GTIC v1.1,FK-2,Coverage bound,proved under stated assumptions,finite invitation blocks,specialists/Frontline.md
+FK v0.2 or GTIC v1.1,FK-3,Self-confirming exclusion,proved under stated assumptions,identical transcripts,specialists/Frontline.md
+FK v0.2 or GTIC v1.1,FK-4,New feasible actions,proved under stated assumptions,finite contingent plans,specialists/Frontline.md
+FK v0.2 or GTIC v1.1,FK-5,Exact-law deployment decision,proved under stated assumptions,two worldwise implementable routes,specialists/Frontline.md
+FK v0.2 or GTIC v1.1,H-1,Attainable hybrid coefficients,proved under stated assumptions,"CDS 1–3, 5, 8",proofs/Hybrid.md
+FK v0.2 or GTIC v1.1,A-1,Maximum invisible width,proved under stated assumptions,finite transcript matrix,proofs/Accessibility.md
+FK v0.2 or GTIC v1.1,A-2,Visible coalitions,proved under stated assumptions,unrestricted bit laws,proofs/Accessibility.md
+FK v0.2 or GTIC v1.1,A-3,Sharp price regret,proved under stated assumptions,A-1 + FK-5,proofs/Accessibility.md
+FK v0.2 or GTIC v1.1,E-1,Recognition after a proposal,proved under stated assumptions,"fixed record, two actions",cases/December_10.md
+FK v0.2 or GTIC v1.1,E-2,Relationship preservation option,proved under stated assumptions,stationary binary activation and exit,cases/December_10.md
+v1.2,R-1,incremental recognized feasible delivery,exact conditional identity,additive unique rewards and noninterference,proofs or Review.md
+v1.2,R-2,optimized preservation,exact policy comparison,comparable feasible menus and full costs,proofs or Review.md
+v1.2,R-3,deletion-induced extinction and loss,corrected classical criteria,finite types and productive reachable classes,proofs or Review.md
+v1.2,R-4,recognition under unknown dependence,sharp partial identification,unrestricted event coupling,proofs or Review.md
+v1.2,F-1,feasibility attribution,partial identification,conditional execution and diagnostic model,proofs or Review.md
+v1.2,F-2,three-equilibrium replacement trap,proved shape criterion,deterministic interior unclipped binomial family,proofs or Review.md
+v1.2,S-1,common prohibition,exact finite criterion,statewise safety,proofs or Review.md
+v1.2,S-2,timely communication,exact cover,fully informed encoder and implementable decoder,proofs or Review.md
+v1.2,S-3,cooperation threshold,exact for specified strategies,public detection and credible safe fallback,proofs or Review.md
+v1.2,S-4,joint protective and intellectual complementarity,finite feasibility and value theorem,correct world support and timely refinement,proofs or Review.md
+v1.2,Universal,unrestricted coexistence advantage,refuted,hidden worlds and cheap matched replacement,proofs or Review.md
+v1.2,F-3,clipped finite parameter grid,363 bistable cases exactly,960 specified rational settings only,proofs or Review.md
+Claude v0.1 reviewed v1.2,U-1,original statement preserved in Unification.zip,corrected classes/reward corridor,UIP; see U-specific conditions,Review.md
+Claude v0.1 reviewed v1.2,U-2,original statement preserved in Unification.zip,corrected recognition/derivative,UIP; see U-specific conditions,Review.md
+Claude v0.1 reviewed v1.2,U-3,original statement preserved in Unification.zip,orthant bound confirmed,UIP; see U-specific conditions,Review.md
+Claude v0.1 reviewed v1.2,U-4,original statement preserved in Unification.zip,corrected; F-1 to F-3,UIP; see U-specific conditions,Review.md
+Claude v0.1 reviewed v1.2,U-5,original statement preserved in Unification.zip,qualified statistical certification,UIP; see U-specific conditions,Review.md
+Claude v0.1 reviewed v1.2,U-6,original statement preserved in Unification.zip,hidden-world impossibility,UIP; see U-specific conditions,Review.md
+Claude v0.1 reviewed v1.2,U-7,original statement preserved in Unification.zip,qualified factorization and ordering,UIP; see U-specific conditions,Review.md
+Claude v0.1 reviewed v1.2,U-8,original statement preserved in Unification.zip,catalogue with domain restrictions,UIP; see U-specific conditions,Review.md
+Claude v0.1 reviewed v1.2,U-9,original statement preserved in Unification.zip,replaced by R-1–4/S-4,UIP; see U-specific conditions,Review.md
+Final discovery v1.0,PC-1,sharp necessary and sufficient theorem,established tools and new program application; high,binary class finite experiment,specialists/Protected_cooperation.md
+Final discovery v1.0,PC-2,exact private safe payoff,close fair-classification precedent; moderate,finite priors and menus,specialists/Protected_cooperation.md
+Final discovery v1.0,PC-3,uniform sequential separation,combination for review; high,fresh conditional states and persistent class; exponent bound may be loose,specialists/Protected_cooperation.md
+Final discovery v1.0,PC-4,exact multi-class inference LP and separation,potential specialist application; high,visible action and lawful randomization; coalition order matters,specialists/Protected_cooperation.md
+Final discovery v1.0,PC-5,exact utility and disclosure frontier,combination using classical LP duality; high,finite two-class menus; safety remains hard,specialists/Protected_cooperation.md
+Final discovery v1.0,EC-1,exact mean-error threshold,classical intermittent filtering; medium,scalar independent innovations and exact readings,specialists/Enclosure_and_correction.md
+Final discovery v1.0,EC-2,exact tail threshold,classical Markov series; medium,stationary signal-independent access,specialists/Enclosure_and_correction.md
+Final discovery v1.0,EC-3,exact balanced calendar,convex allocation; low,finite freely scheduled audits,specialists/Enclosure_and_correction.md
+Final discovery v1.0,DC-1,sharp communication lower bound,classical coding; low,uniform independent state patterns; prefix-free code,specialists/Enclosure_and_correction.md
+Final discovery v1.0,DC-2,exact audited score identity,established decision theory; low,proper logarithmic scoring and ignorable verification,specialists/Enclosure_and_correction.md
+Final discovery v1.0,NT-1,sharp local linear stability threshold,classical delay result; medium,positive systems; global bound sufficient only,specialists/Networks_time_and_replacement.md
+Final discovery v1.0,NT-2,exact collective bistability separation,model extension; medium,symmetric two-department model; organizational inference limited,specialists/Networks_time_and_replacement.md
+Final discovery v1.0,NF-1,typical terminal growth coefficient,derived corollary; stronger priority resides in CDS,disconnected groups and inherited small deviation tails,specialists/Networks_time_and_replacement.md
+Final discovery v1.0,DY-1,exact viable policy comparison,classical dynamic decision theory; low,common state and defined continuation value,specialists/Networks_time_and_replacement.md
+Final discovery v1.0,DY-2,exact growth threshold,elementary model; low,additive disjoint tasks and independent delivery,specialists/Networks_time_and_replacement.md

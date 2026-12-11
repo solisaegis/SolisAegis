@@ -1,0 +1,3 @@
+# Atlas identity check
+
+Frozen release SHA-256 2205c9895b5e224af5a7837851094cfadbedfeade6fb00cc05b52120496f75c9. Exact member OIN001_The_Question_After_the_Answer_Final_v1_0_LOCKED_2026-10-25/01_FINAL_LOCKED_MANUSCRIPT/The_Question_After_the_Answer_Integrated_91_Question_Atlas_Final_v1.0.md. SHA-256 45c1dffc2a5de901812a6860b5b5d78e7c8561b0372ca1ea8805e11ff41a7fcc, also found in the internal Final v1.0 lock record. All 91 distinct candidate-expansion heading identifiers equal the open-overlay ID set. Atlas_open_IDs.txt reproduces the source order. No question text, status or examination was changed.

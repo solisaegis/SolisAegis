@@ -1,0 +1,12 @@
+id,claim,mathematical_status,dependencies,proof,scope
+GT21-FR,Worldwise boundedness and slope,proved,SS-1 and C4,proofs/General_law.md,stake-independent actual menu
+GT21-MX,Sharp public-coin mixture summary floor,proved,GL2-1 and Claude A,proofs/General_law.md,affinity and worldwise-cost summaries
+GL2*,Correctability and renewal,reconciled conditional law,GL2-3 and C1 and GT21-MX,proofs/General_law.md,iff for actual premium only
+SS-2a/b,Fixed-count stakes with logarithmic correction,proved with corrected initial ratio,binomial tails,Technical_appendix.md,one symmetric binary channel
+AS-1/2,Adaptive directional KL coefficient,proved,classical controlled testing,Technical_appendix.md,finite positive-cost common-support menu
+GT21-EA,Sharp exponential adaptive pricing orders including supercritical factor,proved in model,EA-1/2 and fair-walk concentration,proofs/Adaptive_price.md,fixed parameters one symmetric channel
+IS-1/2/3,Imperfect source and optimized fallback,proved,AS-1 and branch conditioning,Technical_appendix.md,fixed finite side alphabet
+GT21-EC,Passive history degradation under extra resets,proved,Claude F and EC-F,proofs/Environmental_change.md,state-independent stationary resets
+GT21-RE,Flagged access transfers sharp orders to renewal,conditional corollary,IS-2 and GT21-EA and GL2-3,proofs/General_law.md,matched baseline price and residual clock
+Claude D,Exponential order of trap passage,confirmed with interval witnesses,monotone chain and mgf,Proof_audit.md,exact exponent open
+Claude H,CDS discovery-to-stakes coupling,open for endogenous CDS,CDS dynamics and additional value assumptions,Proof_audit.md,separable exogenous count corollary only

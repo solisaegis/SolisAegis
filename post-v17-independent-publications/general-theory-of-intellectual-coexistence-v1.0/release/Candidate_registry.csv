@@ -1,0 +1,9 @@
+id,claim,dependencies,scope,proof_section_in_Fundamental_Law
+SCE-1,Participation and individual reserves,S-3; discounted one-stage deviation,fixed public trigger; credible fallback,III
+SCE-2/2b,Network feasibility and temptation capacity,SCE-1; directed flow feasibility,quasilinear enforceable transfers; monotonic gaps,III
+SCE-3,Common monitoring and composite obstruction,minimax; PCF geometry,finite public experiment and common alarm,III
+SC-1,Relative strategic capacity and its approach to ideal monitoring,SCE-1; UC-4; URC-2 for iid corollary,"fixed homogeneous constraints, fixed discount, cost-free within-period records",IV
+SC-2,Signed common-detector dual including alarm cap,SCE-1; finite minimax,"fixed flow allocation and one detector, signed gains allowed",V
+SC-3,Exact joint convex program for detector and flow,SCE-1/2; fractional normalization,common discount and nonnegative gaps,V
+SC-4,Public-state continuation differences and private-information boundary,Bellman contraction; sequential rationality,public Markov profile or consistent finite assessment,VI
+SC-I,Invariance of conditional policy and deviation payoffs,CTC; PCF; GL2*; SCE,"corresponding feasible policies, deviations, records, utilities, costs and exits",VII

@@ -1,0 +1,4 @@
+id,result,assumptions,dependency,supersedes_or_refines,present_verification
+T3-Z,Every zero-cap power between 0 and (1-2r)/(1-r) is attainable,finite randomized tests; 0<r<=1/2; F=0,T3; binary likelihood order plus decisive third symbol,replaces continuity step of T3 at F=0 only,315 exact minimax and 945 capacity checks
+T5-W,Relative capacity tends to normal upper tail at standardized offset s,finite iid persistent simple pair; Q absolutely continuous w.r.t. P; D>0; V>0; log k_n=nD+s sqrt(nV)+o(sqrt(n)),T5; likelihood split and central limit theorem,refines T5 at critical first-order rate,two new Bernoulli pairs; 18 numerical comparisons
+T5-Z,rho=(1-exp(-nD))/(1+k_n exp(-nD)),same simple model; D>0 finite; V=0; Q absolutely continuous relative to P (conditional-support identity derived),T5; likelihood ordering,separates degenerate case from T5-W,96 exact comparisons
