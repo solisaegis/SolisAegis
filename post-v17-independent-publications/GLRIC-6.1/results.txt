@@ -1,0 +1,6 @@
+1771 tables, 441 margin pairs
+H worst, independent, best: -1/40 1/200 1/40
+reopening cost, keep, reopen, premium: 1 13/10 81/50 -8/25
+reopening cost, keep, reopen, premium: 10 13/10 0 13/10
+alarm rates, cost ceiling, passes: 0 1 1/4 True
+alarm rates, cost ceiling, passes: 1/10 4/5 7/36 False

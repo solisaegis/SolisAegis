@@ -1,0 +1,6 @@
+(60, (8, 2, 1, 1, 1, 1, 1, 1)) in billionths 2374999999 2375000001
+(160, (7, 2, 2, 2, 1, 1, 1)) in billionths 2396782221 2396782222
+(32, (6, 2, 2, 2, 2, 2)) in billionths 2405639062 2405639063
+mean in billionths 2392720656 2392720657
+maximum in billionths 2405639062 2405639063
+two-state public lottery cases PASS 729

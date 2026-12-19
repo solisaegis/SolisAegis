@@ -1,0 +1,3 @@
+I: deterrence, tie and 21 posteriors passed
+J: 5115 ranked-list checks passed
+K: 10164 delay and information comparisons passed, including costs. Five worked values checked separately.

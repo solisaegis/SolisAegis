@@ -1,0 +1,13 @@
+shift, machine [(Fraction(5, 8), Fraction(5, 8)), (Fraction(529, 625), Fraction(304, 625)), (Fraction(304, 625), Fraction(529, 625))]
+prior, posterior for flag, premium 0 0 -7/100
+prior, posterior for flag, premium 1/10 529/3958 683/12500
+prior, posterior for flag, premium 3/10 3174/8123 11/100
+cap, budget, sharp minimum 12 8 96/13
+cap, budget, sharp minimum 12 9 108/13
+cap, budget, sharp minimum 20 10 1280/231
+cap, budget, sharp minimum 20 14 256/33
+cap, budget, sharp minimum 20 15 640/77
+cap, budget, sharp minimum 60 43 516/65
+cap, budget, sharp minimum 60 44 528/65
+responses, net gains 3 [Fraction(-1, 20), Fraction(-7, 20)]
+responses, net gains 4 [Fraction(1, 5), Fraction(-1, 10)]

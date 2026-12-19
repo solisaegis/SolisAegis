@@ -1,0 +1,5 @@
+L1 {(0, 0): 4, (1, 1): 8, (1, 0): 2, (0, 1): 2} early checks 11/8
+L2: 6560 nonzero weight grids plus zero identity
+L3: 7 plans per party, 101 substitute prices each. Outside, team, gain: 117/200 17/25 19/200
+L4: 49 ordered comparisons
+L5: 101 displacement probabilities. Break-even 1/4
