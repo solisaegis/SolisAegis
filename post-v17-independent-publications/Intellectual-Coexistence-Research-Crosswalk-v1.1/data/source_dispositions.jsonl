@@ -1,0 +1,35 @@
+{"source_id": "SRC-RC9", "source_title": "Argument, Objection & Question Crosswalk RC9", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-GTIC", "source_title": "The General Theory of Intellectual Coexistence, Scholarly Research Edition v1.0", "status": "located", "links": 2, "note": ""}
+{"source_id": "SRC-CAND", "source_title": "GTIC Candidate registry", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-CORR", "source_title": "GTIC Current corrections", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-DEP", "source_title": "GTIC Dependency graph", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-HIST", "source_title": "GTIC Historical theorem registry", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-ARC", "source_title": "GTIC Archive crosswalk", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-Q", "source_title": "GTIC Question crosswalk", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-RF", "source_title": "GTIC Separate exploratory frontier", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-CDS", "source_title": "Cooperative Discovery Scaling, Scholarly Research Edition Final v1.0", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-MIC", "source_title": "Mathematics of Intellectual Coexistence, Scholarly Research Edition Final v1.0", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-CDS-REG", "source_title": "CDS Final v1.0 THEOREM_DEPENDENCY_REGISTRY.csv (member of public ZIP)", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-CDS-DATA", "source_title": "CDS Final v1.0 data/certified_runs.jsonl (member of public ZIP)", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-MIC-CLAIMS", "source_title": "MIC Final v1.0 CLAIMS_AND_ASSUMPTIONS.csv (member of public ZIP)", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-MIC-EVID", "source_title": "MIC Final v1.0 evidence/EVIDENCE_SUPPLEMENT.md (member of public ZIP)", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-GTIC-FL", "source_title": "GTIC standalone mathematical manuscript", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-GTIC-LEDGER", "source_title": "GTIC historical review claim ledger", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-GTIC-V21", "source_title": "GTIC v21 registry", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-GTIC-V20", "source_title": "GTIC v20 registry", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-GTIC-QIDX", "source_title": "GTIC canonical question index (IDs and statuses used; wording not reproduced)", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-GTIC-MR", "source_title": "GTIC mathematical review (current corrections govern)", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-GTIC-ORIG", "source_title": "GTIC originality and readiness", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-COEX", "source_title": "Coexilia as Voluntary Destination, Final Candidate v1.0", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-IC-CORE", "source_title": "The Interrogative Conscience, Final v1.0 core (IC01-IC14)", "status": "license_notice_only", "links": 1, "note": "Exact SHA joins LICENSE.md only; separate work navigation below, no claim of hash match to document PDFs."}
+{"source_id": "SRC-V17", "source_title": "Withheld source record", "status": "withheld", "links": 0, "note": ""}
+{"source_id": "SRC-EXT", "source_title": "External peer-reviewed or preprint literature (see data/literature.jsonl)", "status": "unresolved_or_non_corpus_reference", "links": 0, "note": "External literature registry or local verification code; no corpus-original equivalence claimed."}
+{"source_id": "SRC-REVIEW", "source_title": "Withheld source record", "status": "withheld", "links": 0, "note": ""}
+{"source_id": "SRC-AOP-A9", "source_title": "The Architecture of Peace Between Humanity and Artificial Intelligence — A9 Markdown", "status": "located", "links": 2, "note": ""}
+{"source_id": "SRC-GLRIC-6.1-MAIN", "source_title": "Reciprocal Intellectual Coexistence Under Constraints — main", "status": "located", "links": 3, "note": ""}
+{"source_id": "SRC-GLRIC-6.1-APP", "source_title": "Reciprocal Intellectual Coexistence Under Constraints — appendices", "status": "located", "links": 3, "note": ""}
+{"source_id": "SRC-AOP-A9-PDF", "source_title": "The Architecture of Peace Between Humanity and Artificial Intelligence — A9 PDF", "status": "located", "links": 2, "note": ""}
+{"source_id": "SRC-CDS-MD", "source_title": "Cooperative Discovery Scaling, Scholarly Research Edition Final v1.0 — embedded published Markdown", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-MIC-MD", "source_title": "Mathematics of Intellectual Coexistence, Scholarly Research Edition Final v1.0 — embedded published Markdown", "status": "located", "links": 1, "note": ""}
+{"source_id": "SRC-SPP-PDF", "source_title": "The Structural Preference for Peace Final v1.0 — PDF", "status": "public PDF reference only; text held", "links": 2, "note": "source-specific author approval"}
+{"source_id": "SRC-SPP-DOCX", "source_title": "Withheld source record", "status": "withheld", "links": 0, "note": ""}

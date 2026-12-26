@@ -1,0 +1,59 @@
+{"relation": "acknowledged_antecedent", "meaning": "The source text itself credits the target as earlier work. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "adverse_evidence", "meaning": "The target records evidence against, or limiting, the source. Not a proof claim.", "edge_count": 2, "not_proof": true}
+{"relation": "application_context", "meaning": "The source work supplies a setting in which the target may apply. Not a proof claim.", "edge_count": 20, "not_proof": true}
+{"relation": "attained_by", "meaning": "The bound in the source is reached by the construction in the target. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "closely_related_prior_work", "meaning": "External work close enough to the target that novelty must be judged against it. Not a proof claim.", "edge_count": 8, "not_proof": true}
+{"relation": "compared_with", "meaning": "The two are set side by side; neither derives the other. Not a proof claim.", "edge_count": 3, "not_proof": true}
+{"relation": "conceptual_extension", "meaning": "The target extends an idea in the source without a formal derivation. Not a proof claim.", "edge_count": 2, "not_proof": true}
+{"relation": "conceptual_relevance", "meaning": "The target bears on the question in the source only conceptually. Not a proof claim.", "edge_count": 3, "not_proof": true}
+{"relation": "conditional_bridge", "meaning": "The source can feed the target only if extra stated assumptions hold. Not a proof claim.", "edge_count": 3, "not_proof": true}
+{"relation": "conditional_research_relevance", "meaning": "The target may bear on the question in the source under stated assumptions; it does not answer it. Not a proof claim.", "edge_count": 58, "not_proof": true}
+{"relation": "consistency_check_for", "meaning": "Finite computations in the source agree with the target; they do not prove it. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "consult_model", "meaning": "Read the target for the assumptions behind the source. Not a proof claim.", "edge_count": 40, "not_proof": true}
+{"relation": "contained_in_section", "meaning": "The target section states the source result or counterexample. This link identifies placement only.", "edge_count": 73, "not_proof": true}
+{"relation": "corrected_by", "meaning": "The target repairs an error or gap in the source. Not a proof claim.", "edge_count": 2, "not_proof": true}
+{"relation": "counterexample_to_overgeneralization", "meaning": "The target is a counterexample to a broader reading of the source. Not a proof claim.", "edge_count": 6, "not_proof": true}
+{"relation": "covers_section", "meaning": "The source pillar is assigned to the target chapter in the source table. Not a proof claim.", "edge_count": 93, "not_proof": true}
+{"relation": "different_question", "meaning": "The two look alike but answer different questions. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "distinct_from", "meaning": "The two must not be treated as the same result. Not a proof claim.", "edge_count": 2, "not_proof": true}
+{"relation": "endpoint_attained_by", "meaning": "The endpoint value in the source is reached by the target. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "established_antecedent", "meaning": "External established work that the target builds on. Not a proof claim.", "edge_count": 27, "not_proof": true}
+{"relation": "evidence_boundary", "meaning": "The target states what the evidence for the source can and cannot show. Not a proof claim.", "edge_count": 2, "not_proof": true}
+{"relation": "expanded_by", "meaning": "The target section or appendix develops the source further. Not a proof claim.", "edge_count": 13, "not_proof": true}
+{"relation": "explains", "meaning": "The source explains the effect recorded in the target. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "exploratory_not_answered", "meaning": "The target explores the question in the source and leaves it unanswered. Not a proof claim.", "edge_count": 10, "not_proof": true}
+{"relation": "foundation_of", "meaning": "The source is a predecessor line that the target cites. Not a proof claim.", "edge_count": 61, "not_proof": true}
+{"relation": "has_part", "meaning": "The target is one part of the source statement. Not a proof claim.", "edge_count": 11, "not_proof": true}
+{"relation": "has_public_part", "meaning": "Only the target part of the source is public. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "illustrated_by", "meaning": "The target is a worked example of the source. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "illustrates", "meaning": "The source is an example of the point made in the target. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "interpretive_comparison", "meaning": "An editorial comparison with no formal link. Not a proof claim.", "edge_count": 23, "not_proof": true}
+{"relation": "investigates", "meaning": "The question in the source is studied, not settled, in the target. Not a proof claim.", "edge_count": 28, "not_proof": true}
+{"relation": "leaves_open", "meaning": "The source result leaves the target question open. Not a proof claim.", "edge_count": 4, "not_proof": true}
+{"relation": "limited_by", "meaning": "The target states a case or condition where the source does not hold. Not a proof claim.", "edge_count": 3, "not_proof": true}
+{"relation": "limits_generalization", "meaning": "The negative result in the source restricts how far the target can be generalized. Not a proof claim.", "edge_count": 10, "not_proof": true}
+{"relation": "model_extension", "meaning": "The target extends the model used in the source. Not a proof claim.", "edge_count": 11, "not_proof": true}
+{"relation": "motivated_by", "meaning": "The method in the source responds to the problem shown in the target. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "motivates_open_inquiry", "meaning": "The source raises the target question without answering it. Not a proof claim.", "edge_count": 13, "not_proof": true}
+{"relation": "numerical_support_for", "meaning": "Finite numerical results in the source agree with the target conjecture; they do not prove it. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "overlapping_question", "meaning": "The two questions share a subject but may differ in scope. Not a proof claim.", "edge_count": 8, "not_proof": true}
+{"relation": "proof_context", "meaning": "The target supplies the setting needed to read the argument in the source. Not a proof claim.", "edge_count": 5, "not_proof": true}
+{"relation": "proof_dependency", "meaning": "The written argument for one of the two uses the other; the dependency has not been independently verified. Not a proof claim.", "edge_count": 57, "not_proof": true}
+{"relation": "qualified_by", "meaning": "The target adds a condition needed to read the source correctly. Not a proof claim.", "edge_count": 18, "not_proof": true}
+{"relation": "qualified_by_section", "meaning": "Read the target for assumptions, limits or a derivation needed to interpret the source. This link does not assert containment or proof.", "edge_count": 11, "not_proof": true}
+{"relation": "qualifies", "meaning": "The source adds a condition needed to read the target correctly. Not a proof claim.", "edge_count": 7, "not_proof": true}
+{"relation": "realizes", "meaning": "The source gives a concrete case of the abstract point in the target. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "refined_by", "meaning": "The target sharpens the source. Not a proof claim.", "edge_count": 17, "not_proof": true}
+{"relation": "related_geometry", "meaning": "The two use the same geometric structure. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "related_model", "meaning": "The two models are related but not interchangeable. Not a proof claim.", "edge_count": 11, "not_proof": true}
+{"relation": "related_research", "meaning": "The two address related subjects; no formal link is claimed. Not a proof claim.", "edge_count": 25, "not_proof": true}
+{"relation": "requires_distinct_marginal_assumptions", "meaning": "The target needs marginal assumptions that the source does not supply. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "review_pending", "meaning": "The specialist examination in the source is still outstanding for the target. Not a proof claim.", "edge_count": 34, "not_proof": true}
+{"relation": "rights_boundary", "meaning": "The target states a human-rights limit that applies to the source. Not a proof claim.", "edge_count": 3, "not_proof": true}
+{"relation": "scoped_bridge", "meaning": "The two connect only within a stated restricted setting. Not a proof claim.", "edge_count": 2, "not_proof": true}
+{"relation": "separate_computational_evidence_for", "meaning": "The source is computational evidence kept apart from the proof of the target. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "shared_rights_boundary", "meaning": "Both state the same human-rights limit; no mathematical link is claimed. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "supports_corollary", "meaning": "The source supports the target corollary. Not a proof claim.", "edge_count": 12, "not_proof": true}
+{"relation": "supports_synthesis", "meaning": "The source is one input to the target synthesis. Not a proof claim.", "edge_count": 2, "not_proof": true}
+{"relation": "translated_by", "meaning": "The target restates the source in plain language. Not a proof claim.", "edge_count": 1, "not_proof": true}
+{"relation": "used_by", "meaning": "The target uses the source as a rule or input. Not a proof claim.", "edge_count": 1, "not_proof": true}
