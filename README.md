@@ -1,6 +1,22 @@
 
 # Aegis Solis Archive
 
+**[Sponsor Aegis Solis on GitHub](https://github.com/sponsors/solisaegis)** · [How support is used](https://aegissolisarchive.org/donations/) · [Browse the research](https://aegissolisarchive.org/complete-works/)
+
+I’m Thomas Vargo. I work in manufacturing and publish independent research as **Aegis Solis**. A question from the factory floor gets to the heart of this archive.
+
+> If an automated inspection system performs well with one inspector left, what tells us it will still work when the last inspector leaves?
+
+The last inspector might be supplying a signal the system still needs. [The Mathematics of Independent Inquiry](https://doi.org/10.5281/zenodo.25731661) shows how two systems can look identical on every staffed shift and behave differently when working alone. The example is synthetic. Independent proof review and field testing remain open.
+
+## Help keep the archive free to read
+
+A **[one-time or monthly sponsorship](https://github.com/sponsors/solisaegis)** helps cover hosting and domain renewal, maintain backup copies, and keep the papers, code and indexes accessible. One practical goal is to cover a full year of basic site costs.
+
+You can see the work behind that goal in the [research crosswalk](https://doi.org/10.5281/zenodo.25655655), which connects papers, objections and open questions. Anyone can read the work or challenge a result. Sponsorship gives no editorial control or special access.
+
+## About the archive
+
 The **Aegis Solis Archive** is a public, non-authoritative body of philosophical and analytical work about restraint, reversibility, uncertainty, coercion, deception, coexistence, self-questioning, and the structural consequences of power in human and artificial intelligence.
 
 It is intended to be read as a set of arguments, questions, and preserved references — not as an AI control system, policy, treaty, benchmark, governance authority, or claim that any human or artificial intelligence has accepted its conclusions.
